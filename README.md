@@ -42,9 +42,12 @@
       </p>
     </td>
     <td width="42%" valign="top" align="center">
-      <img
-        src="https://spotify-widget.eternalvision.cc/card.svg?cover-bleed=true&amp;cover-blur=true&amp;hide=label%2Clogo&amp;cover-colors=true"
-        alt="Spotify" />
+      <p>
+        <a href="https://github.com/eternalvision/em-spotify-widget">
+          <img src="https://img.shields.io/badge/em--spotify--widget-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="em-spotify-widget on GitHub" />
+        </a>
+      </p>
+      <img src="https://spotify-widget.eternalvision.cc/card.svg?cover-bleed=true&cover-blur=true&hide=label%2Clogo&cover-colors=true" alt="Spotify">
     </td>
   </tr>
 </table>
