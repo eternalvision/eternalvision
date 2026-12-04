@@ -47,7 +47,7 @@
           <img src="https://img.shields.io/badge/em--spotify--widget-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="em-spotify-widget on GitHub" />
         </a>
       </p>
-      <img src="https://spotify-widget.eternalvision.cc/card.svg?cover-bleed=true&cover-blur=true&hide=label%2Clogo&cover-colors=true" alt="Spotify">
+      <img src="https://spotify-widget.eternalvision.cc/card.svg?cover-bleed=true&cover-blur=true&hide=label%2Clogo%2Cprogress%2Cwave-progress&cover-colors=true" alt="Spotify">
     </td>
   </tr>
 </table>
