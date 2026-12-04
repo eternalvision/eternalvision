@@ -43,8 +43,8 @@
     </td>
     <td width="42%" valign="top" align="center">
       <img
-        src="https://spotify-github-profile.kittinanx.com/api/view?uid=31csja3bnd7oq3igyhi5xauxdceu&amp;cover_image=true&amp;theme=default&amp;show_offline=true&amp;background_color=000000&amp;interchange=false&amp;bar_color=555555&amp;bar_color_cover=false"
-        alt="Spotify Profile" />
+        src="https://spotify-widget.eternalvision.cc/card.svg?cover-bleed=true&amp;cover-blur=true&amp;hide=label%2Clogo&amp;cover-colors=true"
+        alt="Spotify" />
     </td>
   </tr>
 </table>
