@@ -48,6 +48,11 @@
         </a>
       </p>
       <img src="https://spotify-widget.eternalvision.cc/card.svg?cover-bleed=true&cover-blur=true&hide=label%2Clogo%2Cprogress%2Cwave-progress&cover-colors=true" alt="Spotify">
+      <p>
+        <a href="https://open.spotify.com/user/31csja3bnd7oq3igyhi5xauxdceu">
+          <img src="https://spotify-widget.eternalvision.cc/card.svg?widget=profile" alt="Spotify profile">
+        </a>
+      </p>
     </td>
   </tr>
 </table>
