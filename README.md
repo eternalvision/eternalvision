@@ -312,13 +312,6 @@
   <img src="https://streak-stats.demolab.com?user=eternalvision&amp;theme=dark&amp;background=0D1117&amp;border=30363D&amp;border_radius=10&amp;ring=9198A1&amp;fire=D0D7DE&amp;currStreakNum=E6EDF3&amp;currStreakLabel=E6EDF3&amp;sideNums=E6EDF3&amp;sideLabels=9198A1&amp;dates=9198A1&amp;stroke=30363D" alt="GitHub streak" height="195" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eternalvision/eternalvision/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/github-snake.svg" alt="Contribution snake" />
-  </picture>
-</p>
-
 <h2 align="center">Technology Stack</h2>
 
 <div align="center">
