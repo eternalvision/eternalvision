@@ -14,6 +14,15 @@
     <img src="https://img.shields.io/badge/GitHub-eternalvision-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
   </a>
   <a href="https://gitlab.com/eternalvision"><img src="https://img.shields.io/badge/GitLab-2b2b2b?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" /></a>
+  <a href="https://www.instagram.com/lxrmpr/" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Instagram-lxrmpr-2b2b2b?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
+  </a>
+  <a href="https://t.me/lxrmpr" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Telegram-lxrmpr-2b2b2b?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" />
+  </a>
+  <a href="https://unsplash.com/@lxrmpr" target="_blank" rel="noreferrer">
+    <img src="https://img.shields.io/badge/Unsplash-lxrmpr-2b2b2b?style=for-the-badge&amp;logo=unsplash&amp;logoColor=white" alt="Unsplash" />
+  </a>
   <a href="mailto:al.priadchenko@gmail.com">
     <img src="https://img.shields.io/badge/Email-al.priadchenko%40gmail.com-3a3a3a?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
   </a>
