@@ -88,28 +88,24 @@
 <p><strong>Full-Stack &amp; DevOps Engineer · Aug 2026 – present</strong></p>
 <p>Full-stack and DevOps work across ASIANA’s travel-tech portfolio.</p>
 <ul>
-<li><strong>Letuška CMS.</strong> A visual block editor with responsive previews, undo and redo, reusable sections and data-driven content. Multilingual preview and publishing. Catalog blocks, content models and search filters for the Study.cz migration.</li>
+<li><strong>Letuška CMS.</strong> A headless CMS for the Letuška, Asiana, Víza and Study sites on SvelteKit, Svelte 5, Drizzle, PostgreSQL and Redis. A visual block editor with previews, undo and redo, multilingual publishing, and content editing by an agent over MCP.</li>
 <li><strong>Travel booking.</strong> <a href="https://letim.cz/">letim.cz</a>, the new booking platform: SvelteKit and Svelte 5, Express 5, Prisma, PostgreSQL, Redis, pnpm monorepo. Also the legacy Angular and NgRx apps.</li>
 <li><strong>Delivery and auth.</strong> The build and release pipeline: GitLab CI, Docker, Kubernetes, private image and npm registries. A compile-safe 4-layer auth model with Redis sessions per surface.</li>
 <li><strong>Integrations.</strong> Kiwi, RateHawk, Amadeus, GPWebPay; OpenTelemetry tracing.</li>
-<li><strong>Airline distribution.</strong> Angular admin, REST API and PostgreSQL for routes and departure airports, with bulk edits, import, export and validation.</li>
+<li><strong>Amadeus MPIS.</strong> Admin, REST API and PostgreSQL for the routes behind instant flight search on dst.letuska.cz: bulk edits, validation, publishing with backups, upload to Amadeus over SFTP.</li>
+<li><strong>Webflow.</strong> asiana.cz, asianamice.com, study.cz and viza.cz: a charity gift campaign with 517 gifts and Zapier booking checks, UTM lead attribution in forms, GTM and form fixes.</li>
 <li><strong>Developer tooling.</strong> A Claude Code plugin, CLI and MCP server for the team. A shared config package for Angular, SvelteKit and Express, with accessibility, localization, test and code quality checks.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
 <p align="center">
-<a href="https://www.vypisflow.cz/en">
-  <img src="https://www.vypisflow.cz/logo.svg" alt="VýpisFlow logo" width="48" height="48" />
-</a>
-<br />
-<a href="https://www.vypisflow.cz/en"><img src="https://img.shields.io/badge/V%C3%BDpisFlow-2b2b2b?style=for-the-badge" alt="VýpisFlow" /></a>
+<img src="https://img.shields.io/badge/Offline%20scoring%20app%20%C2%B7%20NDA-2b2b2b?style=for-the-badge&amp;logo=expo&amp;logoColor=white" alt="Offline scoring app under NDA" />
 </p>
-<p><strong>B2B fintech tool, built from scratch · Jul 2026 – present</strong></p>
-<p>Converts PDF statements of Czech and EU banks into <strong>POHODA XML, MultiCash .sta and ABO/GPC</strong>, entirely in the browser: PDFs are never uploaded. Built for <a href="https://www.lvaccounting.eu/">LV účetnictví</a>.</p>
+<p><strong>Mobile Engineer · Nov 2026 – present</strong></p>
+<p>An offline judging app, under NDA. Judges score on tablets without internet; results sync later.</p>
 <ul>
-<li>Per-bank parsers, opening and closing balance reconciliation, and a Vitest matrix of <strong>165 bank, currency and export combinations</strong> at launch.</li>
-<li>Conversion previews, saved export profiles, batch ZIP downloads.</li>
-<li>Next.js static export, TypeScript, Redux Toolkit, Tailwind CSS; Clerk, Stripe, Cloudflare Pages and D1, GitLab CI.</li>
+<li>Expo, React Native, React 19 and strict TypeScript, local SQLite storage.</li>
+<li>A design system on React Native, light and dark themes, localization.</li>
 </ul>
 </td>
 </tr>
@@ -119,6 +115,23 @@
 
 <table align="center">
 <tr>
+<td width="50%" valign="top">
+<p align="center">
+<a href="https://www.vypisflow.cz/en">
+  <img src="https://www.vypisflow.cz/logo.svg" alt="VýpisFlow logo" width="48" height="48" />
+</a>
+<br />
+<a href="https://www.vypisflow.cz/en"><img src="https://img.shields.io/badge/V%C3%BDpisFlow-2b2b2b?style=for-the-badge" alt="VýpisFlow" /></a>
+</p>
+<p><strong>VýpisFlow · Full-Stack Engineer · Jul – Dec 2026</strong></p>
+<p>Built from scratch; now in maintenance and support.</p>
+<p>Converts PDF statements of Czech and EU banks into <strong>POHODA XML, MultiCash .sta and ABO/GPC</strong>, entirely in the browser: PDFs are never uploaded. Built for <a href="https://www.lvaccounting.eu/">LV účetnictví</a>.</p>
+<ul>
+<li>Per-bank parsers, opening and closing balance reconciliation, and a Vitest matrix of <strong>165 bank, currency and export combinations</strong> at launch.</li>
+<li>Conversion previews, saved export profiles, batch ZIP downloads.</li>
+<li>Next.js static export, TypeScript, Redux Toolkit, Tailwind CSS; Clerk, Stripe, Cloudflare Pages and D1, GitLab CI.</li>
+</ul>
+</td>
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.tafprojects.com/" target="_blank" rel="noreferrer">
@@ -146,6 +159,8 @@
 </details>
 <p><a href="https://www.tafprojects.com/">TAF projects</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.simplecoin.eu" target="_blank" rel="noreferrer">
@@ -173,8 +188,6 @@
 </details>
 <p><a href="https://www.simplecoin.eu/en">Simplecoin</a> · <a href="https://exchange.simplecoin.eu/">Exchange</a> · <a href="https://wallet.simplecoin.eu/">Wallet</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://odinpay.eu" target="_blank" rel="noreferrer">
@@ -202,6 +215,8 @@
 </details>
 <p><a href="https://odinpay.eu/">Odin Pay</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://praha.itstep.org/en" target="_blank" rel="noreferrer">
@@ -227,8 +242,6 @@
 </ul>
 </details>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <p align="center">
 <a href="https://www.instarum.cz/">
@@ -240,6 +253,8 @@
 <p><strong>INSTARUM · Freelance Frontend Engineer · May–Jun 2026</strong></p>
 <p>A Next.js 16 and React 19 site in four languages for a Prague engineering company: accessible project gallery, light and dark themes, validated contact form with Resend, structured SEO, Google Consent Mode. <a href="https://www.instarum.cz/">INSTARUM</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.lvaccounting.eu" target="_blank" rel="noreferrer">
@@ -258,8 +273,6 @@
 <p><strong>LV účetnictví · Freelance Next.js Developer · Aug 2025</strong></p>
 <p>A marketing and enquiry site in Czech, English, Russian and Ukrainian: an enquiry for each package, Formik and Yup with server checks, Resend, reviews from Google Sheets, GTM lead events, GitHub Actions deploys to Vercel. <a href="https://www.lvaccounting.eu/">LV účetnictví</a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.artviko.cz/cs" target="_blank" rel="noreferrer">
