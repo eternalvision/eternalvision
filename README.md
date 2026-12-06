@@ -138,7 +138,7 @@
 <p align="center">
         <a href="https://www.simplecoin.eu" target="_blank" rel="noreferrer">
           <img
-            src="https://www.simplecoin.eu/favicons/apple-touch-icon.png"
+            src="./assets/simplecoin-logo.png"
             alt="Simplecoin logo"
             height="48" />
         </a>
