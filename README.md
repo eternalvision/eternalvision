@@ -8,7 +8,7 @@
 <div align="center">
   <a href="https://portfolio.eternalvision.cc/"><img src="https://img.shields.io/badge/Portfolio-2b2b2b?style=for-the-badge" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/priadchenko" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-priadchenko-2b2b2b?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/LinkedIn-priadchenko-2b2b2b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjYiIHI9IjIuMyIvPjxyZWN0IHg9IjMiIHk9IjguNCIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNiIvPjxyZWN0IHg9IjkuNCIgeT0iOC40IiB3aWR0aD0iMy45IiBoZWlnaHQ9IjEyLjYiLz48cGF0aCBkPSJNMTMuMyAxMS4yYy44LTEuNyAyLjQtMy4xIDQuNi0zLjEgMy4yIDAgNC4xIDIuMSA0LjEgNS4yVjIxaC00di02LjljMC0xLjYtLjMtMi45LTEuOS0yLjktMS43IDAtMi44IDEuMi0yLjggMy4yeiIvPjwvc3ZnPgo%3D" alt="LinkedIn" />
   </a>
   <a href="https://github.com/eternalvision" target="_blank" rel="noreferrer">
     <img src="https://img.shields.io/badge/GitHub-eternalvision-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
