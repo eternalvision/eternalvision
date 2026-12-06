@@ -1,7 +1,7 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:000000,45:2b2b2b,100:555555&amp;text=Alexander%20Priadchenko&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=38&amp;desc=Software%20Engineer%20%7C%20Full-stack%2C%20Frontend%20Platforms%20and%20DevOps&amp;descAlignY=60&amp;descSize=16"
-    alt="Alexander Priadchenko - Software Engineer"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:000000,45:2b2b2b,100:555555&amp;text=Alexander%20Priadchenko&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=38&amp;desc=Full-Stack%20%26%20DevOps%20Engineer%20%7C%20TypeScript%20%C2%B7%20React%20%C2%B7%20Svelte%20%C2%B7%20Node.js&amp;descAlignY=60&amp;descSize=16"
+    alt="Alexander Priadchenko - Full-Stack &amp; DevOps Engineer"
     width="100%" />
 </div>
 
@@ -32,8 +32,8 @@
     <td width="58%" valign="top">
       <h3>Engineering Profile</h3>
       <p><strong>Prague, Czechia</strong></p>
-      <p>I build web products and the systems that ship them. My work spans travel booking, fintech, and B2B SaaS, from React and Svelte interfaces to Node.js APIs, shared packages, and production infrastructure.</p>
-      <p>I’ve also built native Android software and taught web engineering in Prague and Kyiv.</p>
+      <p>About 4 years of commercial work on frontend and full-stack products in fintech, crypto, travel and SaaS. Strongest in React and TypeScript; I own features from UI architecture to Node.js APIs, Docker, CI/CD and production.</p>
+      <p>Author of <a href="https://github.com/eternalvision/ecmact">ECMact</a>, an open-source reactive UI library on native Web Components.</p>
       <p align="center">
         <img
           src="./assets/gifs/footer-loop.gif"
@@ -77,12 +77,14 @@
 <a href="https://www.letuska.cz/"><img src="https://img.shields.io/badge/ASIANA%20%2F%20Letu%C5%A1ka-2b2b2b?style=for-the-badge" alt="ASIANA / Letuška" /></a>
 </p>
 <p><strong>Full-Stack &amp; DevOps Engineer · Aug 2026 – present</strong></p>
-<p>I work across ASIANA’s travel booking, content management, airline distribution, and developer tooling.</p>
+<p>Full-stack and DevOps work across ASIANA’s travel-tech portfolio.</p>
 <ul>
-<li><strong>Letuška CMS.</strong> Built a visual block editor with responsive previews, undo and redo, reusable sections, and data-driven content. Implemented multilingual preview and publishing workflows, and contributed catalog blocks, content models, and search filters for the Study.cz migration.</li>
-<li><strong>Travel booking.</strong> Modernized <a href="https://letim.cz/">letim.cz</a> across SvelteKit and Express. Migrated the monorepo to pnpm, upgraded dependencies, expanded GitLab CI test coverage, and strengthened types across hotel booking, checkout, and shared models. Worked on Docker and Kubernetes deployment configuration.</li>
-<li><strong>Airline distribution.</strong> Built an Angular admin interface, REST API, and PostgreSQL layer for managing routes and departure airports, with bulk edits, import and export, and automated validation.</li>
-<li><strong>Developer tooling.</strong> Built a shared configuration package and CLI for Angular, SvelteKit, and Express. Rolled out checks for accessibility, localization, testing, and code quality across the mobile app, flight map, and partner portal, and extracted reusable localization tooling from the SvelteKit starter.</li>
+<li><strong>Letuška CMS.</strong> A visual block editor with responsive previews, undo and redo, reusable sections and data-driven content. Multilingual preview and publishing. Catalog blocks, content models and search filters for the Study.cz migration.</li>
+<li><strong>Travel booking.</strong> <a href="https://letim.cz/">letim.cz</a>, the new booking platform: SvelteKit and Svelte 5, Express 5, Prisma, PostgreSQL, Redis, pnpm monorepo. Also the legacy Angular and NgRx apps.</li>
+<li><strong>Delivery and auth.</strong> The build and release pipeline: GitLab CI, Docker, Kubernetes, private image and npm registries. A compile-safe 4-layer auth model with Redis sessions per surface.</li>
+<li><strong>Integrations.</strong> Kiwi, RateHawk, Amadeus, GPWebPay; OpenTelemetry tracing.</li>
+<li><strong>Airline distribution.</strong> Angular admin, REST API and PostgreSQL for routes and departure airports, with bulk edits, import, export and validation.</li>
+<li><strong>Developer tooling.</strong> A Claude Code plugin, CLI and MCP server for the team. A shared config package for Angular, SvelteKit and Express, with accessibility, localization, test and code quality checks.</li>
 </ul>
 </td>
 <td width="50%" valign="top">
@@ -93,11 +95,12 @@
 <br />
 <a href="https://www.vypisflow.cz/en"><img src="https://img.shields.io/badge/V%C3%BDpisFlow-2b2b2b?style=for-the-badge" alt="VýpisFlow" /></a>
 </p>
-<p><strong>Browser-based accounting SaaS</strong></p>
-<p>I built the initial product for <a href="https://www.lvaccounting.eu/">LV účetnictví</a> in Jul–Aug 2026 and continue to develop it. It converts bank statements into <strong>POHODA XML, MultiCash, and ABO/GPC</strong>. The product now also supports invoice imports for POHODA. Source documents are processed in the browser.</p>
+<p><strong>B2B fintech tool, built from scratch · Jul 2026 – present</strong></p>
+<p>Converts PDF statements of Czech and EU banks into <strong>POHODA XML, MultiCash .sta and ABO/GPC</strong>, entirely in the browser: PDFs are never uploaded. Built for <a href="https://www.lvaccounting.eu/">LV účetnictví</a>.</p>
 <ul>
-<li>Built bank-specific parsers, opening and closing balance reconciliation, and a Vitest matrix covering <strong>165 bank, currency, and export combinations</strong> at launch.</li>
-<li>Added conversion previews, saved export profiles, and batch ZIP downloads. Built with Next.js, TypeScript, Redux Toolkit, and Tailwind CSS, with Clerk for authentication, Stripe for billing, and Cloudflare Pages and D1 for hosting and data.</li>
+<li>Per-bank parsers, opening and closing balance reconciliation, and a Vitest matrix of <strong>165 bank, currency and export combinations</strong> at launch.</li>
+<li>Conversion previews, saved export profiles, batch ZIP downloads.</li>
+<li>Next.js static export, TypeScript, Redux Toolkit, Tailwind CSS; Clerk, Stripe, Cloudflare Pages and D1, GitLab CI.</li>
 </ul>
 </td>
 </tr>
@@ -122,17 +125,17 @@
             alt="TAF projects" />
         </a>
       </p>
-<p><strong>Time Anthropology Foundation · Frontend Team Lead · Started Mar 2026</strong></p>
-<p>Led a three-person frontend team and shipped customer and back-office apps on a React 19 monorepo with a shared Mantine component library.</p>
+<p><strong>TAF projects · Frontend Team Lead · Mar – Jul 2026</strong></p>
+<p>Customer and back-office apps on one React 19 monorepo with a shared Mantine library.</p>
 <details>
 <summary>Project details</summary>
 <ul>
-<li>Led a three-person frontend team while implementing features, reviewing code, and making architecture decisions.</li>
-<li>Built a React 19 and TypeScript monorepo with Vite, pnpm, and Turborepo. Published a shared Mantine-based UI library to a private GitLab npm registry.</li>
-<li>Shipped a mobile-first customer app and a back-office admin app from the same UI foundation, with Redux Toolkit, localization, analytics, and a shared release pipeline.</li>
+<li>Led a frontend team of three: features, code review, architecture.</li>
+<li>React 19 and TypeScript on Vite, pnpm and Turborepo. The shared Mantine library <code>@taf/ui</code> in a private GitLab npm registry.</li>
+<li>A mobile-first customer SPA and a back-office app on that library, with Redux Toolkit, i18n, SEO, GTM analytics and one release pipeline.</li>
 </ul>
 </details>
-<p><a href="https://www.tafprojects.com/">TAF Projects</a></p>
+<p><a href="https://www.tafprojects.com/">TAF projects</a></p>
 </td>
 <td width="50%" valign="top">
 <p align="center">
@@ -150,13 +153,13 @@
         </a>
       </p>
 <p><strong>Frontend Platform, DevOps &amp; Android · Nov 2024 – May 2026</strong></p>
-<p>Rebuilt a live crypto exchange into independently deployable React apps, owned multi-host release infrastructure, and built a Kotlin app for hardware-backed transaction signing.</p>
+<p>Rebuilt the whole frontend of the oldest Czech crypto exchange alone, ran its delivery, and wrote a Kotlin app for hardware-backed signing.</p>
 <details>
 <summary>Project details</summary>
 <ul>
-<li><strong>Frontend Platform Engineer · Nov 2024 – May 2026.</strong> Rebuilt the frontend of a live crypto exchange from React 17 and Parcel into a React 19, Vite, and pnpm/Turborepo monorepo. Split exchange, wallet, landing, and maintenance into independently deployable apps and built shared UI and app foundations. Owned frontend API contracts, state, localization, tests, and release tooling.</li>
-<li><strong>Platform &amp; Release / DevOps Engineer · Jun 2025 – May 2026.</strong> Owned multi-host Docker and Traefik delivery for the exchange, wallet, landing, and WordPress sites. Set up per-app GitLab pipelines, private npm publishing, environment promotion, and production observability. Ran wallet infrastructure and managed secure operator access.</li>
-<li><strong>Android Application Engineer · Sep 2025 – Jan 2026.</strong> Built a Kotlin and Jetpack Compose app for hardware-backed transaction signing using Android Keystore and ECDSA. Used Room, DataStore, OkHttp, and WorkManager. Automated signed APK releases in GitLab CI, added in-app updates, and reduced APK size by 64% with R8.</li>
+<li><strong>Frontend Platform Engineer · Nov 2024 – May 2026.</strong> A legacy React 17 and Parcel monolith became a React 19, Vite and pnpm/Turborepo platform of 6 production apps. Each app is a thin shell over two packages written from scratch: <code>@simplecoin/ui</code> (80k+ lines of strict TypeScript, 190+ pages, 45 Redux slices) and <code>@simplecoin/app-kit</code>, where a new app is a config file. KYC with Onfido and Sumsub, Trezor, real-time charts, 10 languages, 200+ Vitest files.</li>
+<li><strong>Platform &amp; Release / DevOps Engineer · Jun 2025 – May 2026.</strong> Docker and Traefik multi-host delivery for the exchange, wallet, landing and WordPress. Per-app GitLab CI/CD, private npm publishing, release orchestration across 8 packages. Wallet-daemon infrastructure with operator access over SSH, Tailscale and Teleport.</li>
+<li><strong>Android Application Engineer · Sep 2025 – Jan 2026.</strong> A Kotlin and Jetpack Compose app that signs crypto-transaction requests with ECDSA (secp256r1) keys in the Android Keystore; Room, DataStore, OkHttp, WorkManager. Signed APKs from GitLab CI, in-app updates, R8 cut the size by 64%.</li>
 </ul>
 </details>
 <p><a href="https://www.simplecoin.eu/en">Simplecoin</a> · <a href="https://exchange.simplecoin.eu/">Exchange</a> · <a href="https://wallet.simplecoin.eu/">Wallet</a></p>
@@ -179,13 +182,13 @@
         </a>
       </p>
 <p><strong>Infrastructure Team Lead / Acting CTO · Jun–Dec 2025</strong></p>
-<p>Led infrastructure and security for a fintech payments platform, covering Linux operations, identity, disaster recovery, monitoring, and an Angular operator console.</p>
+<p>Infrastructure and security of a fintech payments platform: Linux, identity, disaster recovery, monitoring and an Angular operator console.</p>
 <details>
 <summary>Project details</summary>
 <ul>
-<li>Owned Linux, PostgreSQL, Nginx, and systemd infrastructure for a fintech payments platform. Defined backup and disaster recovery runbooks, vulnerability management, and production operations.</li>
-<li>Set up identity and access with Keycloak and Camunda, integrated DFNS, and implemented security monitoring with Wazuh and SIEM tooling.</li>
-<li>Delivered and maintained the Angular operator console and its deployment pipeline.</li>
+<li>Linux, PostgreSQL, Nginx and systemd in production. Backup and disaster recovery runbooks, vulnerability management.</li>
+<li>Identity and access with Keycloak and Camunda: realms, theming, DFNS keys. Security monitoring with Wazuh and SIEM.</li>
+<li>The Angular operator console and its deployment pipeline.</li>
 </ul>
 </details>
 <p><a href="https://odinpay.eu/">Odin Pay</a></p>
@@ -206,12 +209,12 @@
         </a>
       </p>
 <p><strong>Engineering Educator &amp; Course Author</strong></p>
-<p>Mentored 18+ frontend cohorts in Prague and created and taught a practical Node.js course in Kyiv.</p>
+<p>18+ frontend cohorts in Prague and a Node.js course of my own in Kyiv.</p>
 <details>
 <summary>Project details</summary>
 <ul>
-<li><strong>Prague · Frontend Engineering Educator &amp; Mentor · Jan 2023 – Oct 2025.</strong> Mentored 18+ cohorts through project-based HTML, CSS, JavaScript, React, architecture, and debugging. <a href="https://praha.itstep.org/">STEP IT Academy Praha</a></li>
-<li><strong>Kyiv · Backend Engineering Educator &amp; Course Author · Jan–Jul 2024.</strong> Designed and taught a practical Node.js course covering Express, PostgreSQL, MongoDB, authentication, WebSockets, email workflows, and cloud deployment. <a href="https://itstep.org/ru">STEP IT Academy</a></li>
+<li><strong>Prague · Frontend Engineering Educator &amp; Mentor · Jan 2023 – Oct 2025.</strong> 18+ cohorts through JavaScript, React, HTML, CSS and SCSS, frontend architecture and debugging. <a href="https://praha.itstep.org/">STEP IT Academy Praha</a></li>
+<li><strong>Kyiv · Backend Engineering Educator &amp; Course Author · Jan–Jul 2024.</strong> Wrote and taught a Node.js course built around one full application: streams, events, Express, PostgreSQL, MongoDB, authentication, sockets, email and cloud deployment. <a href="https://itstep.org/ru">STEP IT Academy</a></li>
 </ul>
 </details>
 </td>
@@ -226,7 +229,7 @@
 <a href="https://www.instarum.cz/"><img src="https://img.shields.io/badge/INSTARUM-2b2b2b?style=for-the-badge" alt="INSTARUM" /></a>
 </p>
 <p><strong>INSTARUM · Freelance Frontend Engineer · May–Jun 2026</strong></p>
-<p>Delivered a four-language Next.js 16 and React 19 site for a Prague engineering company, with an accessible project gallery, light and dark themes, a validated contact form, Resend, structured SEO, and Google Consent Mode. <a href="https://www.instarum.cz/">INSTARUM</a></p>
+<p>A Next.js 16 and React 19 site in four languages for a Prague engineering company: accessible project gallery, light and dark themes, validated contact form with Resend, structured SEO, Google Consent Mode. <a href="https://www.instarum.cz/">INSTARUM</a></p>
 </td>
 <td width="50%" valign="top">
 <p align="center">
@@ -243,8 +246,8 @@
             alt="LV accounting" />
         </a>
       </p>
-<p><strong>LV účetnictví · Frontend Engineer · Aug 2025</strong></p>
-<p>Built a multilingual Next.js marketing site with pricing tied to package-specific enquiries, Resend confirmations, Google Sheets review ingestion, GTM lead events, and GitHub Actions deployments to Vercel. <a href="https://www.lvaccounting.eu/">LV účetnictví</a></p>
+<p><strong>LV účetnictví · Freelance Next.js Developer · Aug 2025</strong></p>
+<p>A marketing and enquiry site in Czech, English, Russian and Ukrainian: an enquiry for each package, Formik and Yup with server checks, Resend, reviews from Google Sheets, GTM lead events, GitHub Actions deploys to Vercel. <a href="https://www.lvaccounting.eu/">LV účetnictví</a></p>
 </td>
 </tr>
 <tr>
@@ -253,7 +256,7 @@
 <img src="https://img.shields.io/badge/Create%20Business%20Club-2b2b2b?style=for-the-badge&amp;logo=webflow&amp;logoColor=white" alt="Create Business Club" />
 </p>
 <p><strong>Create Business Club · Webflow Developer / Layout Designer · Nov 2024 – Jan 2025</strong></p>
-<p>Built responsive marketing pages and maintained their content in Webflow.</p>
+<p>Responsive marketing pages and their content in Webflow.</p>
 </td>
 <td width="50%" valign="top">
 <p align="center">
@@ -271,7 +274,7 @@
         </a>
       </p>
 <p><strong>ART VIKO · Full-Stack Web Developer · Oct 2022 – Mar 2023</strong></p>
-<p>Built a React, Express, and MongoDB workforce and payroll platform with role-based access, JWT, multilingual workflows, editable grouped tables, ASMIS integration, and internal reporting. <a href="https://www.artviko.cz/cs">ART VIKO</a></p>
+<p>A workforce and payroll platform on React, Express and MongoDB: JWT, admin and user roles, several languages, payroll calculation, ASMIS and other API integrations. <a href="https://www.artviko.cz/cs">ART VIKO</a></p>
 </td>
 </tr>
 </table>
@@ -535,8 +538,8 @@
           width="160" />
       </p>
       <p>
-        SvelteKit and React applications, shared UI foundations, routing,
-        localization, and typed monorepos with per-package test coverage.
+        SvelteKit and React apps, shared UI packages, routing, localization,
+        typed monorepos with tests per package.
       </p>
     </td>
     <td valign="top" width="33%">
@@ -549,7 +552,7 @@
       </p>
       <p>
         Docker and Kubernetes, GitLab CI/CD, private registries, Nginx and
-        Traefik routing, and OpenTelemetry for production releases.
+        Traefik, OpenTelemetry in production.
       </p>
     </td>
     <td valign="top" width="33%">
@@ -561,8 +564,8 @@
           width="160" />
       </p>
       <p>
-        Booking and payment integrations, session-based authentication,
-        hardware-backed signing, and browser-based document processing.
+        Booking and payment integrations, session authentication,
+        hardware-backed signing, document processing in the browser.
       </p>
     </td>
   </tr>
