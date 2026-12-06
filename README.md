@@ -262,13 +262,6 @@
 <tr>
 <td width="50%" valign="top">
 <p align="center">
-<img src="https://img.shields.io/badge/Create%20Business%20Club-2b2b2b?style=for-the-badge&amp;logo=webflow&amp;logoColor=white" alt="Create Business Club" />
-</p>
-<p><strong>Create Business Club · Webflow Developer / Layout Designer · Nov 2024 – Jan 2025</strong></p>
-<p>Responsive marketing pages and their content in Webflow.</p>
-</td>
-<td width="50%" valign="top">
-<p align="center">
         <a href="https://www.artviko.cz/cs" target="_blank" rel="noreferrer">
           <img
             src="https://www.artviko.cz/assets/layouts/default/images/artviko-logo.svg"
