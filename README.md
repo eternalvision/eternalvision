@@ -38,7 +38,7 @@
         <img
           src="./assets/gifs/footer-loop.gif"
           alt="Abstract engineering loop"
-          width="180" />
+          width="400" />
       </p>
     </td>
     <td width="42%" valign="top" align="center">
