@@ -306,6 +306,12 @@
 </p>
 
 <!-- releases:start -->
+<p align="center"><strong>Latest ECMact releases</strong></p>
+<ul>
+<li><a href="https://github.com/eternalvision/ecmact/releases/tag/v3.1.1"><code>v3.1.1</code></a> · 5 Dec 2026</li>
+<li><a href="https://github.com/eternalvision/ecmact/releases/tag/v3.1.0"><code>v3.1.0</code></a> · 4 Dec 2026</li>
+<li><a href="https://github.com/eternalvision/ecmact/releases/tag/v3.0.2"><code>v3.0.2</code></a> · 3 Dec 2026</li>
+</ul>
 <!-- releases:end -->
 
 <h2 align="center">GitHub Activity</h2>
