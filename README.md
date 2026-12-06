@@ -87,6 +87,8 @@
 </p>
 <p><strong>Full-Stack &amp; DevOps Engineer · Aug 2026 – present</strong></p>
 <p>Full-stack and DevOps work across ASIANA’s travel-tech portfolio.</p>
+<details>
+<summary>Project details</summary>
 <ul>
 <li><strong>Letuška CMS.</strong> A headless CMS for the Letuška, Asiana, Víza and Study sites on SvelteKit, Svelte 5, Drizzle, PostgreSQL and Redis. A visual block editor with previews, undo and redo, multilingual publishing, and content editing by an agent over MCP.</li>
 <li><strong>Travel booking.</strong> <a href="https://letim.cz/">letim.cz</a>, the new booking platform: SvelteKit and Svelte 5, Express 5, Prisma, PostgreSQL, Redis, pnpm monorepo. Also the legacy Angular and NgRx apps.</li>
@@ -96,6 +98,7 @@
 <li><strong>Webflow.</strong> asiana.cz, asianamice.com, study.cz and viza.cz: a charity gift campaign with 517 gifts and Zapier booking checks, UTM lead attribution in forms, GTM and form fixes.</li>
 <li><strong>Developer tooling.</strong> A Claude Code plugin, CLI and MCP server for the team. A shared config package for Angular, SvelteKit and Express, with accessibility, localization, test and code quality checks.</li>
 </ul>
+</details>
 </td>
 <td width="50%" valign="top">
 <p align="center">
@@ -103,10 +106,13 @@
 </p>
 <p><strong>Mobile Engineer · Nov 2026 – present</strong></p>
 <p>An offline judging app, under NDA. Judges score on tablets without internet; results sync later.</p>
+<details>
+<summary>Project details</summary>
 <ul>
 <li>Expo, React Native, React 19 and strict TypeScript, local SQLite storage.</li>
 <li>A design system on React Native, light and dark themes, localization.</li>
 </ul>
+</details>
 </td>
 </tr>
 </table>
@@ -124,13 +130,18 @@
 <a href="https://www.vypisflow.cz/en"><img src="https://img.shields.io/badge/V%C3%BDpisFlow-2b2b2b?style=for-the-badge" alt="VýpisFlow" /></a>
 </p>
 <p><strong>VýpisFlow · Full-Stack Engineer · Jul – Dec 2026</strong></p>
-<p>Built from scratch; now in maintenance and support.</p>
-<p>Converts PDF statements of Czech and EU banks into <strong>POHODA XML, MultiCash .sta and ABO/GPC</strong>, entirely in the browser: PDFs are never uploaded. Built for <a href="https://www.lvaccounting.eu/">LV účetnictví</a>.</p>
+<p>Converts bank statements into <strong>POHODA XML, MultiCash .sta and ABO/GPC</strong> entirely in the browser, for <a href="https://www.lvaccounting.eu/">LV účetnictví</a>. Built from scratch; now in maintenance and support.</p>
+<details>
+<summary>Project details</summary>
 <ul>
-<li>Per-bank parsers, opening and closing balance reconciliation, and a Vitest matrix of <strong>165 bank, currency and export combinations</strong> at launch.</li>
-<li>Conversion previews, saved export profiles, batch ZIP downloads.</li>
-<li>Next.js static export, TypeScript, Redux Toolkit, Tailwind CSS; Clerk, Stripe, Cloudflare Pages and D1, GitLab CI.</li>
+<li>Statements of 20 Czech and international banks and payment services: tested PDF layouts, CAMT.053, MT940, ABO/GPC and bank CSV. Scanned PDFs go through local OCR.</li>
+<li>Safety checks before export: bank and currency must match the file, every transaction is extracted, opening balance plus movements must equal the closing balance. Foreign currency stays in its own amount, with no invented exchange rate.</li>
+<li>Every ZIP carries a validation summary and a full trace of extraction, reconciliation and generation. PDFs are never uploaded.</li>
+<li>A public compatibility matrix, security, changelog and pricing pages in Czech, English, Russian and Ukrainian; SEO pages per format and bank.</li>
+<li>Plans with Stripe billing and shared Office teams, Clerk sign-in, Cloudflare Pages Functions and D1; analytics only after consent, through a typed allowlist.</li>
+<li>Next.js static export, TypeScript, Redux Toolkit, Tailwind CSS, shadcn/ui; a Vitest matrix of 165 bank, currency and export combinations at launch; 89 releases through GitLab CI.</li>
 </ul>
+</details>
 </td>
 <td width="50%" valign="top">
 <p align="center">
@@ -251,7 +262,16 @@
 <a href="https://www.instarum.cz/"><img src="https://img.shields.io/badge/INSTARUM-2b2b2b?style=for-the-badge" alt="INSTARUM" /></a>
 </p>
 <p><strong>INSTARUM · Freelance Frontend Engineer · May–Jun 2026</strong></p>
-<p>A Next.js 16 and React 19 site in four languages for a Prague engineering company: accessible project gallery, light and dark themes, validated contact form with Resend, structured SEO, Google Consent Mode. <a href="https://www.instarum.cz/">INSTARUM</a></p>
+<p>A site in four languages for a Prague engineering company.</p>
+<details>
+<summary>Project details</summary>
+<ul>
+<li>Next.js 16 and React 19, light and dark themes.</li>
+<li>An accessible project gallery and a validated contact form with Resend.</li>
+<li>Structured SEO and Google Consent Mode.</li>
+</ul>
+</details>
+<p><a href="https://www.instarum.cz/">INSTARUM</a></p>
 </td>
 </tr>
 <tr>
@@ -271,7 +291,16 @@
         </a>
       </p>
 <p><strong>LV účetnictví · Freelance Next.js Developer · Aug 2025</strong></p>
-<p>A marketing and enquiry site in Czech, English, Russian and Ukrainian: an enquiry for each package, Formik and Yup with server checks, Resend, reviews from Google Sheets, GTM lead events, GitHub Actions deploys to Vercel. <a href="https://www.lvaccounting.eu/">LV účetnictví</a></p>
+<p>A marketing and enquiry site for an accounting firm in Czech, English, Russian and Ukrainian.</p>
+<details>
+<summary>Project details</summary>
+<ul>
+<li>Next.js and React 19; an enquiry flow for each pricing package, Formik and Yup with server checks, Resend confirmations.</li>
+<li>Reviews pulled from Google Sheets, GTM lead events.</li>
+<li>GitHub Actions deploys to Vercel.</li>
+</ul>
+</details>
+<p><a href="https://www.lvaccounting.eu/">LV účetnictví</a></p>
 </td>
 <td width="50%" valign="top">
 <p align="center">
@@ -289,7 +318,16 @@
         </a>
       </p>
 <p><strong>ART VIKO · Full-Stack Web Developer · Oct 2022 – Mar 2023</strong></p>
-<p>A workforce and payroll platform on React, Express and MongoDB: JWT, admin and user roles, several languages, payroll calculation, ASMIS and other API integrations. <a href="https://www.artviko.cz/cs">ART VIKO</a></p>
+<p>A workforce and payroll platform on React, Express and MongoDB.</p>
+<details>
+<summary>Project details</summary>
+<ul>
+<li>JWT sign-in, admin and user roles, a multilingual interface.</li>
+<li>Payroll calculation and editable grouped tables.</li>
+<li>ASMIS and other API integrations, internal reports.</li>
+</ul>
+</details>
+<p><a href="https://www.artviko.cz/cs">ART VIKO</a></p>
 </td>
 </tr>
 </table>
