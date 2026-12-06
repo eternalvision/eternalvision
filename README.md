@@ -5,28 +5,20 @@
     width="100%" />
 </div>
 
-<div align="center">
-  <a href="https://portfolio.eternalvision.cc/"><img src="https://img.shields.io/badge/Portfolio-2b2b2b?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/priadchenko" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/LinkedIn-priadchenko-2b2b2b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjYiIHI9IjIuMyIvPjxyZWN0IHg9IjMiIHk9IjguNCIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNiIvPjxyZWN0IHg9IjkuNCIgeT0iOC40IiB3aWR0aD0iMy45IiBoZWlnaHQ9IjEyLjYiLz48cGF0aCBkPSJNMTMuMyAxMS4yYy44LTEuNyAyLjQtMy4xIDQuNi0zLjEgMy4yIDAgNC4xIDIuMSA0LjEgNS4yVjIxaC00di02LjljMC0xLjYtLjMtMi45LTEuOS0yLjktMS43IDAtMi44IDEuMi0yLjggMy4yeiIvPjwvc3ZnPgo%3D" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/eternalvision" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/GitHub-eternalvision-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://gitlab.com/eternalvision"><img src="https://img.shields.io/badge/GitLab-2b2b2b?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" /></a>
-  <a href="https://www.instagram.com/lxrmpr/" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Instagram-lxrmpr-2b2b2b?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
-  </a>
-  <a href="https://t.me/lxrmpr" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Telegram-lxrmpr-2b2b2b?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" />
-  </a>
-  <a href="https://unsplash.com/@lxrmpr" target="_blank" rel="noreferrer">
-    <img src="https://img.shields.io/badge/Unsplash-lxrmpr-2b2b2b?style=for-the-badge&amp;logo=unsplash&amp;logoColor=white" alt="Unsplash" />
-  </a>
-  <a href="mailto:al.priadchenko@gmail.com">
-    <img src="https://img.shields.io/badge/Email-al.priadchenko%40gmail.com-3a3a3a?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" />
-  </a>
-</div>
+<table align="center">
+  <tr>
+    <td align="center"><a href="https://portfolio.eternalvision.cc/"><img src="https://img.shields.io/badge/Portfolio-2b2b2b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D" alt="Portfolio" /></a></td>
+    <td align="center"><a href="https://www.linkedin.com/in/priadchenko"><img src="https://img.shields.io/badge/LinkedIn-2b2b2b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjYiIHI9IjIuMyIvPjxyZWN0IHg9IjMiIHk9IjguNCIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNiIvPjxyZWN0IHg9IjkuNCIgeT0iOC40IiB3aWR0aD0iMy45IiBoZWlnaHQ9IjEyLjYiLz48cGF0aCBkPSJNMTMuMyAxMS4yYy44LTEuNyAyLjQtMy4xIDQuNi0zLjEgMy4yIDAgNC4xIDIuMSA0LjEgNS4yVjIxaC00di02LjljMC0xLjYtLjMtMi45LTEuOS0yLjktMS43IDAtMi44IDEuMi0yLjggMy4yeiIvPjwvc3ZnPgo%3D" alt="LinkedIn" /></a></td>
+    <td align="center"><a href="https://github.com/eternalvision"><img src="https://img.shields.io/badge/GitHub-2b2b2b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a></td>
+    <td align="center"><a href="https://gitlab.com/eternalvision"><img src="https://img.shields.io/badge/GitLab-2b2b2b?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" /></a></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://www.instagram.com/lxrmpr/"><img src="https://img.shields.io/badge/Instagram-2b2b2b?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a></td>
+    <td align="center"><a href="https://t.me/lxrmpr"><img src="https://img.shields.io/badge/Telegram-2b2b2b?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a></td>
+    <td align="center"><a href="https://unsplash.com/@lxrmpr"><img src="https://img.shields.io/badge/Unsplash-2b2b2b?style=for-the-badge&amp;logo=unsplash&amp;logoColor=white" alt="Unsplash" /></a></td>
+    <td align="center"><a href="mailto:al.priadchenko@gmail.com"><img src="https://img.shields.io/badge/Email-2b2b2b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a></td>
+  </tr>
+</table>
 
 <br />
 
