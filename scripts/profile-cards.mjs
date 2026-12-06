@@ -59,6 +59,49 @@ const restAll = async (path) => {
   }
 };
 
+const gitlabUser = 'eternalvision';
+
+// GitHub contribution calendar of the last year, as date -> count. Needs a token.
+const githubCalendar = async () => {
+  if (!token) {
+    return new Map();
+  }
+  const query = `query { user(login: "${user}") { contributionsCollection { contributionCalendar { weeks { contributionDays { date contributionCount } } } } } }`;
+  let body = {};
+  try {
+    const response = await fetch('https://api.github.com/graphql', {
+      method: 'POST',
+      headers: { ...headers, 'content-type': 'application/json' },
+      body: JSON.stringify({ query }),
+    });
+    body = response.ok ? await response.json() : {};
+    if (!response.ok || body.errors) {
+      console.warn(`github calendar incomplete: ${response.status} ${(body.errors ?? []).map((error) => error.message).join('; ')}`);
+    }
+  } catch (error) {
+    console.warn(`github calendar skipped: ${error.message}`);
+  }
+  const weeks = body.data?.user?.contributionsCollection?.contributionCalendar?.weeks ?? [];
+  return new Map(weeks.flatMap((week) => week.contributionDays.map((day) => [day.date, day.contributionCount])));
+};
+
+// Public gitlab.com calendar, as date -> count. An unreachable GitLab gives an empty map.
+const gitlabCalendar = async () => {
+  try {
+    const response = await fetch(`https://gitlab.com/users/${gitlabUser}/calendar.json`, {
+      headers: { accept: 'application/json', 'user-agent': headers['user-agent'] },
+    });
+    if (!response.ok) {
+      console.warn(`gitlab calendar skipped: ${response.status}`);
+      return new Map();
+    }
+    return new Map(Object.entries(await response.json()));
+  } catch (error) {
+    console.warn(`gitlab calendar skipped: ${error.message}`);
+    return new Map();
+  }
+};
+
 const contributionsLastYear = async () => {
   if (!token) {
     return null;
@@ -200,6 +243,55 @@ const statsCard = ({ repos, stars, followers, contributions, languages }) => {
   );
 };
 
+// Isometric calendar of the last 53 weeks; a column grows with the contributions of its day.
+const isoCalendar = (github, gitlab) => {
+  const today = new Date();
+  const start = new Date(Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate() - 364));
+  start.setUTCDate(start.getUTCDate() - start.getUTCDay());
+  const days = [];
+  for (let date = new Date(start); date <= today; date.setUTCDate(date.getUTCDate() + 1)) {
+    const key = date.toISOString().slice(0, 10);
+    days.push({ key, count: (github.get(key) ?? 0) + (gitlab.get(key) ?? 0) });
+  }
+  const max = Math.max(1, ...days.map((day) => day.count));
+  const a = 7.2;
+  const b = 4.2;
+  const maxHeight = 54;
+  const weeks = Math.ceil(days.length / 7);
+  const width = 480;
+  const originX = (width - (weeks + 7) * a) / 2 + 7 * a;
+  const originY = 70 + maxHeight;
+  const shades = ['#21262d', '#3d444d', '#656c76', '#9198a1', '#d0d7de'];
+  const cells = days
+    .map((day, index) => ({ ...day, week: Math.floor(index / 7), weekday: index % 7 }))
+    .sort((left, right) => left.week + left.weekday - (right.week + right.weekday))
+    .map(({ count, week, weekday }) => {
+      const level = count === 0 ? 0 : Math.min(4, 1 + Math.floor((Math.log(count + 1) / Math.log(max + 1)) * 4));
+      const height = count === 0 ? 1.5 : 3 + (Math.log(count + 1) / Math.log(max + 1)) * maxHeight;
+      const x = originX + (week - weekday) * a;
+      const y = originY + (week + weekday) * b;
+      const top = `${x},${y - height} ${x + a},${y - height + b} ${x},${y - height + 2 * b} ${x - a},${y - height + b}`;
+      const left = `${x - a},${y - height + b} ${x},${y - height + 2 * b} ${x},${y + 2 * b} ${x - a},${y + b}`;
+      const right = `${x + a},${y - height + b} ${x},${y - height + 2 * b} ${x},${y + 2 * b} ${x + a},${y + b}`;
+      return (
+        `<polygon points="${left}" fill="${shades[level]}" fill-opacity="0.75"/>` +
+        `<polygon points="${right}" fill="${shades[level]}" fill-opacity="0.55"/>` +
+        `<polygon points="${top}" fill="${shades[level]}"/>`
+      );
+    })
+    .join('');
+  const githubTotal = days.reduce((sum, day) => sum + (github.get(day.key) ?? 0), 0);
+  const gitlabTotal = days.reduce((sum, day) => sum + (gitlab.get(day.key) ?? 0), 0);
+  const height = Math.ceil(originY + (weeks + 7) * b + 24);
+  return frame(
+    width,
+    height,
+    `<text x="20" y="33" font-size="15" font-weight="600" fill="${theme.title}">Contributions, last year</text>` +
+      `<text x="${width - 20}" y="33" font-size="12" text-anchor="end" fill="${theme.text}">GitHub ${githubTotal} · GitLab ${gitlabTotal}</text>` +
+      cells,
+  );
+};
+
 const main = async () => {
   await mkdir(outDir, { recursive: true });
   const profile = await rest(`/users/${user}`);
@@ -225,6 +317,8 @@ const main = async () => {
     languages,
   };
   await writeFile(join(outDir, 'stats.svg'), statsCard(stats));
+  const [github, gitlab] = await Promise.all([githubCalendar(), gitlabCalendar()]);
+  await writeFile(join(outDir, 'isocalendar.svg'), isoCalendar(github, gitlab));
   console.log(`wrote ${featured.length} repo cards and stats into ${outDir}`);
 };
 
