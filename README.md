@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:000000,45:2b2b2b,100:555555&amp;text=Alexander%20Priadchenko&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=38&amp;desc=Full-Stack%20%26%20DevOps%20Engineer%20%7C%20TypeScript%20%C2%B7%20React%20%C2%B7%20Svelte%20%C2%B7%20Node.js&amp;descAlignY=60&amp;descSize=16"
+    src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:000000,45:2b2b2b,100:555555&amp;text=Alexander%20Priadchenko&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=38&amp;desc=Full-Stack%20and%20DevOps%20Engineer%20%7C%20TypeScript%20%C2%B7%20React%20%C2%B7%20Svelte%20%C2%B7%20Node.js&amp;descAlignY=60&amp;descSize=16"
     alt="Alexander Priadchenko - Full-Stack &amp; DevOps Engineer"
     width="100%" />
 </div>
@@ -32,7 +32,7 @@
     <td width="58%" valign="top">
       <h3>Engineering Profile</h3>
       <p><strong>Prague, Czechia</strong></p>
-      <p>About 4 years of commercial work on frontend and full-stack products in fintech, crypto, travel and SaaS. Strongest in React and TypeScript; I own features from UI architecture to Node.js APIs, Docker, CI/CD and production.</p>
+      <p>Frontend and full-stack products in fintech, crypto, travel and SaaS. Strongest in React and TypeScript; I own features from UI architecture to Node.js APIs, Docker, CI/CD and production.</p>
       <p>Author of <a href="https://github.com/eternalvision/ecmact">ECMact</a>, an open-source reactive UI library on native Web Components.</p>
       <p align="center">
         <img
