@@ -1,0 +1,231 @@
+// Draws the SVG cards of the profile README: one card per featured repository and a stats card.
+// Runs in the profile-cards workflow; writes into the directory given as the first argument.
+import { mkdir, writeFile } from 'node:fs/promises';
+import { join } from 'node:path';
+
+const user = 'eternalvision';
+const featured = [
+  { repo: 'ecmact' },
+  {
+    repo: 'em-spotify-widget',
+    description: 'Live Spotify widgets for any site: a script, an iframe or an SVG image for a README.',
+  },
+];
+const outDir = process.argv[2] ?? 'dist';
+const token = process.env.GITHUB_TOKEN;
+
+const languageColors = {
+  TypeScript: '#3178c6',
+  JavaScript: '#f1e05a',
+  Svelte: '#ff3e00',
+  HTML: '#e34c26',
+  CSS: '#563d7c',
+  SCSS: '#c6538c',
+  Kotlin: '#a97bff',
+  Vue: '#41b883',
+  Python: '#3572a5',
+  Shell: '#89e051',
+  Dockerfile: '#384d54',
+  Astro: '#ff5a03',
+};
+const fallbackColor = '#8b949e';
+const font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
+const theme = { background: '#0d1117', border: '#30363d', title: '#e6edf3', text: '#9198a1', accent: '#d0d7de' };
+
+const headers = {
+  accept: 'application/vnd.github+json',
+  'user-agent': `${user}-profile-cards`,
+  ...(token ? { authorization: `Bearer ${token}` } : {}),
+};
+
+const rest = async (path) => {
+  const response = await fetch(`https://api.github.com${path}`, { headers });
+  if (!response.ok) {
+    const limited = response.headers.get('x-ratelimit-remaining') === '0';
+    throw new Error(`GET ${path}: ${response.status}${limited ? ' (rate limit reached, set GITHUB_TOKEN)' : ''}`);
+  }
+  return response.json();
+};
+
+// Reads every page of a list endpoint.
+const restAll = async (path) => {
+  const items = [];
+  for (let page = 1; ; page += 1) {
+    const batch = await rest(`${path}${path.includes('?') ? '&' : '?'}per_page=100&page=${page}`);
+    items.push(...batch);
+    if (batch.length < 100) {
+      return items;
+    }
+  }
+};
+
+const contributionsLastYear = async () => {
+  if (!token) {
+    return null;
+  }
+  const query = `query { user(login: "${user}") { contributionsCollection { contributionCalendar { totalContributions } } } }`;
+  const response = await fetch('https://api.github.com/graphql', {
+    method: 'POST',
+    headers: { ...headers, 'content-type': 'application/json' },
+    body: JSON.stringify({ query }),
+  });
+  if (!response.ok) {
+    return null;
+  }
+  const body = await response.json();
+  if (body.errors) {
+    console.warn(`contributions skipped: ${body.errors.map((error) => error.message).join('; ')}`);
+  }
+  return body.data?.user?.contributionsCollection?.contributionCalendar?.totalContributions ?? null;
+};
+
+const escape = (text) =>
+  String(text)
+    .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F]/g, '')
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
+// Splits a description into at most `lines` lines of about `width` characters.
+const wrap = (text, width, lines) => {
+  const result = [];
+  let line = '';
+  for (const word of text.split(/\s+/)) {
+    if (line && (line + ' ' + word).length > width) {
+      result.push(line);
+      line = word;
+    } else {
+      line = (line + ' ' + word).trim();
+    }
+  }
+  result.push(line);
+  if (result.length > lines) {
+    const kept = result.slice(0, lines);
+    kept[lines - 1] = `${kept[lines - 1].replace(/[.,;:]?$/, '')}…`;
+    return kept;
+  }
+  return result;
+};
+
+const frame = (width, height, body) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">` +
+  `<style>text{font-family:${font}}</style>` +
+  `<rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="${theme.background}" stroke="${theme.border}"/>` +
+  body +
+  '</svg>';
+
+const repoIcon = (x, y) =>
+  `<path transform="translate(${x} ${y})" fill="${theme.text}" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>`;
+
+const starIcon = (x, y) =>
+  `<path transform="translate(${x} ${y})" fill="${theme.text}" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>`;
+
+const forkIcon = (x, y) =>
+  `<path transform="translate(${x} ${y})" fill="${theme.text}" d="M5 5.372v.878c0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75v-.878a2.25 2.25 0 1 1 1.5 0v.878a2.25 2.25 0 0 1-2.25 2.25h-1.5v2.128a2.251 2.251 0 1 1-1.5 0V8.5h-1.5A2.25 2.25 0 0 1 3.5 6.25v-.878a2.25 2.25 0 1 1 1.5 0ZM5 3.25a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Zm6.75.75a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm-3 8.75a.75.75 0 1 0-1.5 0 .75.75 0 0 0 1.5 0Z"/>`;
+
+const repoCard = (repo, description) => {
+  const width = 400;
+  const height = 130;
+  const lines = wrap(description ?? 'No description.', 58, 2);
+  const language = repo.language ?? 'Other';
+  const color = languageColors[language] ?? fallbackColor;
+  const text =
+    `<clipPath id="description"><rect x="20" y="44" width="${width - 40}" height="40"/></clipPath>` +
+    `<g clip-path="url(#description)">` +
+    lines
+      .map((line, index) => `<text x="20" y="${62 + index * 18}" font-size="13" fill="${theme.text}">${escape(line)}</text>`)
+      .join('') +
+    '</g>';
+  const footer =
+    `<circle cx="26" cy="106" r="6" fill="${color}"/>` +
+    `<text x="38" y="110" font-size="12" fill="${theme.text}">${escape(language)}</text>` +
+    starIcon(140, 98) +
+    `<text x="160" y="110" font-size="12" fill="${theme.text}">${repo.stargazers_count}</text>` +
+    forkIcon(200, 98) +
+    `<text x="220" y="110" font-size="12" fill="${theme.text}">${repo.forks_count}</text>`;
+  return frame(
+    width,
+    height,
+    repoIcon(20, 20) +
+      `<text x="42" y="33" font-size="15" font-weight="600" fill="${theme.title}">${escape(repo.name)}</text>` +
+      text +
+      footer,
+  );
+};
+
+const statsCard = ({ repos, stars, followers, contributions, languages }) => {
+  const width = 400;
+  const height = 190;
+  const rows = [
+    ['Public repositories', repos],
+    ['Stars earned', stars],
+    ['Followers', followers],
+    ...(contributions === null ? [] : [['Contributions, last year', contributions]]),
+  ];
+  const stats = rows
+    .map(
+      ([label, value], index) =>
+        `<text x="20" y="${60 + index * 22}" font-size="13" fill="${theme.text}">${label}</text>` +
+        `<text x="${width - 20}" y="${60 + index * 22}" font-size="13" font-weight="600" text-anchor="end" fill="${theme.title}">${value}</text>`,
+    )
+    .join('');
+  const total = languages.reduce((sum, [, bytes]) => sum + bytes, 0) || 1;
+  const barY = 60 + rows.length * 22;
+  const barWidth = width - 40;
+  let x = 20;
+  const bar = languages
+    .map(([name, bytes]) => {
+      const part = (bytes / total) * barWidth;
+      const rect = `<rect x="${x.toFixed(2)}" y="${barY}" width="${part.toFixed(2)}" height="8" fill="${languageColors[name] ?? fallbackColor}"/>`;
+      x += part;
+      return rect;
+    })
+    .join('');
+  const legend = languages
+    .map(([name, bytes], index) => {
+      const lx = 20 + (index % 3) * 125;
+      const ly = barY + 30 + Math.floor(index / 3) * 18;
+      return (
+        `<circle cx="${lx + 5}" cy="${ly - 4}" r="5" fill="${languageColors[name] ?? fallbackColor}"/>` +
+        `<text x="${lx + 15}" y="${ly}" font-size="12" fill="${theme.text}">${escape(name.length > 12 ? `${name.slice(0, 11)}…` : name)} ${((bytes / total) * 100).toFixed(1)}%</text>`
+      );
+    })
+    .join('');
+  return frame(
+    width,
+    height + (languages.length > 3 ? 18 : 0),
+    `<text x="20" y="33" font-size="15" font-weight="600" fill="${theme.title}">GitHub stats</text>` +
+      stats +
+      `<clipPath id="bar"><rect x="20" y="${barY}" width="${barWidth}" height="8" rx="4"/></clipPath>` +
+      `<g clip-path="url(#bar)">${bar}</g>` +
+      legend,
+  );
+};
+
+const main = async () => {
+  await mkdir(outDir, { recursive: true });
+  const profile = await rest(`/users/${user}`);
+  const repos = (await restAll(`/users/${user}/repos?type=owner`)).filter((repo) => !repo.fork);
+  for (const { repo, description } of featured) {
+    const data = repos.find((item) => item.name === repo) ?? (await rest(`/repos/${user}/${repo}`));
+    await writeFile(join(outDir, `repo-${repo}.svg`), repoCard(data, description ?? data.description));
+  }
+  // Without a token the language breakdown would exceed the 60 requests an hour.
+  const bytes = new Map();
+  for (const repo of token ? repos : []) {
+    const languages = await rest(`/repos/${user}/${repo.name}/languages`);
+    for (const [name, size] of Object.entries(languages)) {
+      bytes.set(name, (bytes.get(name) ?? 0) + size);
+    }
+  }
+  const languages = [...bytes].sort((a, b) => b[1] - a[1]).slice(0, 6);
+  const stats = {
+    repos: profile.public_repos,
+    stars: repos.reduce((sum, repo) => sum + repo.stargazers_count, 0),
+    followers: profile.followers,
+    contributions: await contributionsLastYear(),
+    languages,
+  };
+  await writeFile(join(outDir, 'stats.svg'), statsCard(stats));
+  console.log(`wrote ${featured.length} repo cards and stats into ${outDir}`);
+};
+
+await main();
