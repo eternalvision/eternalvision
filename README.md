@@ -325,13 +325,6 @@
   <img src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/isocalendar.svg" alt="Contributions on GitHub and GitLab, last year" width="480" />
 </p>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eternalvision/eternalvision/output/pacman-contribution-graph-dark.svg" />
-    <img src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/pacman-contribution-graph.svg" alt="Pac-Man contribution graph" />
-  </picture>
-</p>
-
 <h2 align="center">Technology Stack</h2>
 
 <div align="center">
