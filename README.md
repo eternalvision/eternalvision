@@ -1,22 +1,22 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:000000,45:2b2b2b,100:555555&amp;text=Alexander%20Priadchenko&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=38&amp;desc=Full-Stack%20and%20DevOps%20Engineer%20%7C%20TypeScript%20%C2%B7%20React%20%C2%B7%20Svelte%20%C2%B7%20Node.js&amp;descAlignY=60&amp;descSize=16"
+    src="https://capsule-render.vercel.app/api?type=rounded&amp;height=190&amp;color=0:000000,45:2b2b2b,100:555555&amp;text=Alexander%20Priadchenko&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=38&amp;desc=Full-Stack%20and%20DevOps%20Engineer%20%7C%20TypeScript%20%C2%B7%20React%20%C2%B7%20Svelte%20%C2%B7%20Node.js&amp;descAlignY=60&amp;descSize=16"
     alt="Alexander Priadchenko - Full-Stack &amp; DevOps Engineer"
     width="100%" />
 </div>
 
 <table align="center">
   <tr>
-    <td align="center"><a href="https://portfolio.eternalvision.cc/"><img src="https://img.shields.io/badge/Portfolio-2b2b2b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D" alt="Portfolio" /></a></td>
-    <td align="center"><a href="https://www.linkedin.com/in/priadchenko"><img src="https://img.shields.io/badge/LinkedIn-2b2b2b?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjYiIHI9IjIuMyIvPjxyZWN0IHg9IjMiIHk9IjguNCIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNiIvPjxyZWN0IHg9IjkuNCIgeT0iOC40IiB3aWR0aD0iMy45IiBoZWlnaHQ9IjEyLjYiLz48cGF0aCBkPSJNMTMuMyAxMS4yYy44LTEuNyAyLjQtMy4xIDQuNi0zLjEgMy4yIDAgNC4xIDIuMSA0LjEgNS4yVjIxaC00di02LjljMC0xLjYtLjMtMi45LTEuOS0yLjktMS43IDAtMi44IDEuMi0yLjggMy4yeiIvPjwvc3ZnPgo%3D" alt="LinkedIn" /></a></td>
-    <td align="center"><a href="https://github.com/eternalvision"><img src="https://img.shields.io/badge/GitHub-2b2b2b?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a></td>
-    <td align="center"><a href="https://gitlab.com/eternalvision"><img src="https://img.shields.io/badge/GitLab-2b2b2b?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" /></a></td>
+    <td align="center"><a href="https://portfolio.eternalvision.cc/"><img src="https://img.shields.io/badge/Portfolio-2b2b2b?style=flat&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSJ3aGl0ZSIgc3Ryb2tlLXdpZHRoPSIyIj48Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxwYXRoIGQ9Ik0yIDEyaDIwTTEyIDJhMTUgMTUgMCAwIDEgMCAyME0xMiAyYTE1IDE1IDAgMCAwIDAgMjAiLz48L3N2Zz4%3D" alt="Portfolio" /></a></td>
+    <td align="center"><a href="https://www.linkedin.com/in/priadchenko"><img src="https://img.shields.io/badge/LinkedIn-2b2b2b?style=flat&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjYiIHI9IjIuMyIvPjxyZWN0IHg9IjMiIHk9IjguNCIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNiIvPjxyZWN0IHg9IjkuNCIgeT0iOC40IiB3aWR0aD0iMy45IiBoZWlnaHQ9IjEyLjYiLz48cGF0aCBkPSJNMTMuMyAxMS4yYy44LTEuNyAyLjQtMy4xIDQuNi0zLjEgMy4yIDAgNC4xIDIuMSA0LjEgNS4yVjIxaC00di02LjljMC0xLjYtLjMtMi45LTEuOS0yLjktMS43IDAtMi44IDEuMi0yLjggMy4yeiIvPjwvc3ZnPgo%3D" alt="LinkedIn" /></a></td>
+    <td align="center"><a href="https://github.com/eternalvision"><img src="https://img.shields.io/badge/GitHub-2b2b2b?style=flat&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a></td>
+    <td align="center"><a href="https://gitlab.com/eternalvision"><img src="https://img.shields.io/badge/GitLab-2b2b2b?style=flat&amp;logo=gitlab&amp;logoColor=white" alt="GitLab" /></a></td>
   </tr>
   <tr>
-    <td align="center"><a href="https://www.instagram.com/lxrmpr/"><img src="https://img.shields.io/badge/Instagram-2b2b2b?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a></td>
-    <td align="center"><a href="https://t.me/lxrmpr"><img src="https://img.shields.io/badge/Telegram-2b2b2b?style=for-the-badge&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a></td>
-    <td align="center"><a href="https://unsplash.com/@lxrmpr"><img src="https://img.shields.io/badge/Unsplash-2b2b2b?style=for-the-badge&amp;logo=unsplash&amp;logoColor=white" alt="Unsplash" /></a></td>
-    <td align="center"><a href="mailto:al.priadchenko@gmail.com"><img src="https://img.shields.io/badge/Email-2b2b2b?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a></td>
+    <td align="center"><a href="https://www.instagram.com/lxrmpr/"><img src="https://img.shields.io/badge/Instagram-2b2b2b?style=flat&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a></td>
+    <td align="center"><a href="https://t.me/lxrmpr"><img src="https://img.shields.io/badge/Telegram-2b2b2b?style=flat&amp;logo=telegram&amp;logoColor=white" alt="Telegram" /></a></td>
+    <td align="center"><a href="https://unsplash.com/@lxrmpr"><img src="https://img.shields.io/badge/Unsplash-2b2b2b?style=flat&amp;logo=unsplash&amp;logoColor=white" alt="Unsplash" /></a></td>
+    <td align="center"><a href="mailto:al.priadchenko@gmail.com"><img src="https://img.shields.io/badge/Email-2b2b2b?style=flat&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a></td>
   </tr>
 </table>
 
@@ -40,7 +40,7 @@
     <td width="42%" valign="top" align="center">
       <p>
         <a href="https://github.com/eternalvision/em-spotify-widget">
-          <img src="https://img.shields.io/badge/em--spotify--widget-111111?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="em-spotify-widget on GitHub" />
+          <img src="https://img.shields.io/badge/em--spotify--widget-111111?style=flat&amp;logo=github&amp;logoColor=white" alt="em-spotify-widget on GitHub" />
         </a>
       </p>
       <a href="https://spotify-widget.eternalvision.cc/open">
@@ -64,13 +64,10 @@
 <td width="50%" valign="top">
 <p align="center">
 <a href="https://www.letuska.cz/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://www.letuska.cz/assets/img/logo/cs/logo.svg" />
-    <img src="https://www.letuska.cz/assets/img/logo/cs/logo_dark.svg" alt="Letuška.cz logo" height="48" />
-  </picture>
+  <img src="./assets/logos/letuska.svg" alt="Letuška.cz logo" height="48" />
 </a>
 <br />
-<a href="https://www.letuska.cz/"><img src="https://img.shields.io/badge/ASIANA%20%2F%20Letu%C5%A1ka-2b2b2b?style=for-the-badge" alt="ASIANA / Letuška" /></a>
+<a href="https://www.letuska.cz/"><img src="https://img.shields.io/badge/ASIANA%20%2F%20Letu%C5%A1ka-2b2b2b?style=flat" alt="ASIANA / Letuška" /></a>
 </p>
 <p><strong>ASIANA · Full-Stack &amp; DevOps Engineer · Aug 2026 – present</strong></p>
 <p>Full-stack and DevOps work across ASIANA’s travel-tech portfolio.</p>
@@ -89,7 +86,7 @@
 </td>
 <td width="50%" valign="top">
 <p align="center">
-<img src="https://img.shields.io/badge/Offline%20scoring%20app%20%C2%B7%20NDA-2b2b2b?style=for-the-badge&amp;logo=expo&amp;logoColor=white" alt="Offline scoring app under NDA" />
+<img src="https://img.shields.io/badge/Offline%20scoring%20app%20%C2%B7%20NDA-2b2b2b?style=flat&amp;logo=expo&amp;logoColor=white" alt="Offline scoring app under NDA" />
 </p>
 <p><strong>NDA project · Mobile Engineer · Nov 2026 – present</strong></p>
 <p>An offline judging app, under NDA. Judges score on tablets without internet; results sync later.</p>
@@ -111,10 +108,10 @@
 <td width="50%" valign="top">
 <p align="center">
 <a href="https://www.vypisflow.cz/en">
-  <img src="https://www.vypisflow.cz/logo.svg" alt="VýpisFlow logo" height="48" />
+  <img src="./assets/logos/vypisflow.svg" alt="VýpisFlow logo" height="48" />
 </a>
 <br />
-<a href="https://www.vypisflow.cz/en"><img src="https://img.shields.io/badge/V%C3%BDpisFlow-2b2b2b?style=for-the-badge" alt="VýpisFlow" /></a>
+<a href="https://www.vypisflow.cz/en"><img src="https://img.shields.io/badge/V%C3%BDpisFlow-2b2b2b?style=flat" alt="VýpisFlow" /></a>
 </p>
 <p><strong>VýpisFlow · Full-Stack Engineer · Jul – Dec 2026</strong></p>
 <p>Converts bank statements into <strong>POHODA XML, MultiCash .sta and ABO/GPC</strong> entirely in the browser, for <a href="https://www.lvaccounting.eu/">LV účetnictví</a>. Built from scratch; now in maintenance and support.</p>
@@ -133,15 +130,12 @@
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.tafprojects.com/" target="_blank" rel="noreferrer">
-          <img
-            src="./assets/taf-logo.svg"
-            alt="TAF projects logo"
-            height="48" />
+          <img src="./assets/logos/taf.svg" alt="TAF projects logo" height="48" />
         </a>
         <br />
         <a href="https://www.tafprojects.com/" target="_blank" rel="noreferrer">
           <img
-            src="https://img.shields.io/badge/TAF%20projects-000000?style=for-the-badge"
+            src="https://img.shields.io/badge/TAF%20projects-000000?style=flat"
             alt="TAF projects" />
         </a>
       </p>
@@ -162,15 +156,12 @@
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.simplecoin.eu" target="_blank" rel="noreferrer">
-          <img
-            src="./assets/simplecoin-logo.png"
-            alt="Simplecoin logo"
-            height="48" />
+          <img src="./assets/logos/simplecoin.svg" alt="Simplecoin logo" height="48" />
         </a>
         <br />
         <a href="https://www.simplecoin.eu" target="_blank" rel="noreferrer">
           <img
-            src="https://img.shields.io/badge/Simplecoin-111111?style=for-the-badge"
+            src="https://img.shields.io/badge/Simplecoin-111111?style=flat"
             alt="Simplecoin" />
         </a>
       </p>
@@ -189,15 +180,12 @@
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://odinpay.eu" target="_blank" rel="noreferrer">
-          <img
-            src="https://odinpay.eu/wp-content/uploads/2025/06/odinpay-logo-light.svg"
-            alt="Odin Pay logo"
-            height="48" />
+          <img src="./assets/logos/odinpay.svg" alt="Odin Pay logo" height="48" />
         </a>
         <br />
         <a href="https://odinpay.eu" target="_blank" rel="noreferrer">
           <img
-            src="https://img.shields.io/badge/Odin%20Pay-2b2b2b?style=for-the-badge"
+            src="https://img.shields.io/badge/Odin%20Pay-2b2b2b?style=flat"
             alt="Odin Pay" />
         </a>
       </p>
@@ -218,15 +206,12 @@
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://praha.itstep.org/en" target="_blank" rel="noreferrer">
-          <img
-            src="https://fsx1.itstep.org/api/v1/files/ibxR7UpRJnSqsiCs4U8PK8v69jM5BoAX"
-            alt="STEP IT Academy Praha logo"
-            height="48" />
+          <img src="./assets/logos/step.svg" alt="STEP IT Academy Praha logo" height="48" />
         </a>
         <br />
         <a href="https://praha.itstep.org/en" target="_blank" rel="noreferrer">
           <img
-            src="https://img.shields.io/badge/STEP%20IT%20Academy-3a3a3a?style=for-the-badge"
+            src="https://img.shields.io/badge/STEP%20IT%20Academy-3a3a3a?style=flat"
             alt="STEP IT Academy" />
         </a>
       </p>
@@ -243,10 +228,10 @@
 <td width="50%" valign="top">
 <p align="center">
 <a href="https://www.instarum.cz/">
-  <img src="https://www.instarum.cz/logo.svg" alt="InstaRum logo" height="48" />
+  <img src="./assets/logos/instarum.svg" alt="InstaRum logo" height="48" />
 </a>
 <br />
-<a href="https://www.instarum.cz/"><img src="https://img.shields.io/badge/INSTARUM-2b2b2b?style=for-the-badge" alt="INSTARUM" /></a>
+<a href="https://www.instarum.cz/"><img src="https://img.shields.io/badge/INSTARUM-2b2b2b?style=flat" alt="INSTARUM" /></a>
 </p>
 <p><strong>INSTARUM · Freelance Frontend Engineer · May – Jun 2026</strong></p>
 <p>A site in four languages for a Prague engineering company.</p>
@@ -265,15 +250,12 @@
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.lvaccounting.eu" target="_blank" rel="noreferrer">
-          <img
-            src="https://www.lvaccounting.eu/logo.svg"
-            alt="LV accounting logo"
-            height="48" />
+          <img src="./assets/logos/lv.svg" alt="LV accounting logo" height="48" />
         </a>
         <br />
         <a href="https://www.lvaccounting.eu" target="_blank" rel="noreferrer">
           <img
-            src="https://img.shields.io/badge/LV%20accounting-2b2b2b?style=for-the-badge"
+            src="https://img.shields.io/badge/LV%20accounting-2b2b2b?style=flat"
             alt="LV accounting" />
         </a>
       </p>
@@ -292,15 +274,12 @@
 <td width="50%" valign="top">
 <p align="center">
         <a href="https://www.artviko.cz/cs" target="_blank" rel="noreferrer">
-          <img
-            src="https://www.artviko.cz/assets/layouts/default/images/artviko-logo.svg"
-            alt="ART VIKO logo"
-            height="48" />
+          <img src="./assets/logos/artviko.svg" alt="ART VIKO logo" height="48" />
         </a>
         <br />
         <a href="https://www.artviko.cz/cs" target="_blank" rel="noreferrer">
           <img
-            src="https://img.shields.io/badge/ART%20VIKO%20s.r.o.-111111?style=for-the-badge"
+            src="https://img.shields.io/badge/ART%20VIKO%20s.r.o.-111111?style=flat"
             alt="ART VIKO s.r.o." />
         </a>
       </p>
@@ -329,42 +308,42 @@
   <br />
   <h3>Frontend Foundation</h3>
   <img
-    src="https://img.shields.io/badge/HTML5-2b2b2b?style=for-the-badge&amp;logo=html5&amp;logoColor=white"
+    src="https://img.shields.io/badge/HTML5-2b2b2b?style=flat&amp;logo=html5&amp;logoColor=white"
     alt="HTML5" />
   <img
-    src="https://img.shields.io/badge/CSS3-2b2b2b?style=for-the-badge&amp;logo=css&amp;logoColor=white"
+    src="https://img.shields.io/badge/CSS3-2b2b2b?style=flat&amp;logo=css&amp;logoColor=white"
     alt="CSS3" />
   <img
-    src="https://img.shields.io/badge/Sass-2b2b2b?style=for-the-badge&amp;logo=sass&amp;logoColor=white"
+    src="https://img.shields.io/badge/Sass-2b2b2b?style=flat&amp;logo=sass&amp;logoColor=white"
     alt="Sass" />
   <img
-    src="https://img.shields.io/badge/Tailwind-2b2b2b?style=for-the-badge&amp;logo=tailwindcss&amp;logoColor=white"
+    src="https://img.shields.io/badge/Tailwind-2b2b2b?style=flat&amp;logo=tailwindcss&amp;logoColor=white"
     alt="Tailwind CSS" />
   <br />
   <img
-    src="https://img.shields.io/badge/JavaScript-3a3a3a?style=for-the-badge&amp;logo=javascript&amp;logoColor=white"
+    src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat&amp;logo=javascript&amp;logoColor=white"
     alt="JavaScript" />
   <img
-    src="https://img.shields.io/badge/TypeScript-3a3a3a?style=for-the-badge&amp;logo=typescript&amp;logoColor=white"
+    src="https://img.shields.io/badge/TypeScript-3a3a3a?style=flat&amp;logo=typescript&amp;logoColor=white"
     alt="TypeScript" />
   <br />
   <img
-    src="https://img.shields.io/badge/React-111111?style=for-the-badge&amp;logo=react&amp;logoColor=white"
+    src="https://img.shields.io/badge/React-111111?style=flat&amp;logo=react&amp;logoColor=white"
     alt="React" />
   <img
-    src="https://img.shields.io/badge/Next.js-111111?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white"
+    src="https://img.shields.io/badge/Next.js-111111?style=flat&amp;logo=nextdotjs&amp;logoColor=white"
     alt="Next.js" />
   <img
-    src="https://img.shields.io/badge/Preact-111111?style=for-the-badge&amp;logo=preact&amp;logoColor=white"
+    src="https://img.shields.io/badge/Preact-111111?style=flat&amp;logo=preact&amp;logoColor=white"
     alt="Preact" />
   <img
-    src="https://img.shields.io/badge/Vue-111111?style=for-the-badge&amp;logo=vuedotjs&amp;logoColor=white"
+    src="https://img.shields.io/badge/Vue-111111?style=flat&amp;logo=vuedotjs&amp;logoColor=white"
     alt="Vue" />
   <img
-    src="https://img.shields.io/badge/Vite-111111?style=for-the-badge&amp;logo=vite&amp;logoColor=white"
+    src="https://img.shields.io/badge/Vite-111111?style=flat&amp;logo=vite&amp;logoColor=white"
     alt="Vite" />
-  <img src="https://img.shields.io/badge/SvelteKit-2b2b2b?style=for-the-badge&amp;logo=svelte&amp;logoColor=white" alt="SvelteKit" />
-  <img src="https://img.shields.io/badge/Angular-2b2b2b?style=for-the-badge&amp;logo=angular&amp;logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/SvelteKit-2b2b2b?style=flat&amp;logo=svelte&amp;logoColor=white" alt="SvelteKit" />
+  <img src="https://img.shields.io/badge/Angular-2b2b2b?style=flat&amp;logo=angular&amp;logoColor=white" alt="Angular" />
 </div>
 
 <br />
@@ -374,193 +353,193 @@
     <td align="center" valign="top" width="50%">
       <h3>Architecture &amp; UI</h3>
       <img
-        src="https://img.shields.io/badge/Redux-2b2b2b?style=for-the-badge&amp;logo=redux&amp;logoColor=white"
+        src="https://img.shields.io/badge/Redux-2b2b2b?style=flat&amp;logo=redux&amp;logoColor=white"
         alt="Redux" />
       <img
-        src="https://img.shields.io/badge/Redux%20Toolkit-2b2b2b?style=for-the-badge&amp;logo=redux&amp;logoColor=white"
+        src="https://img.shields.io/badge/Redux%20Toolkit-2b2b2b?style=flat&amp;logo=redux&amp;logoColor=white"
         alt="Redux Toolkit" />
       <img
-        src="https://img.shields.io/badge/Material%20UI-2b2b2b?style=for-the-badge&amp;logo=mui&amp;logoColor=white"
+        src="https://img.shields.io/badge/Material%20UI-2b2b2b?style=flat&amp;logo=mui&amp;logoColor=white"
         alt="Material UI" />
       <img
-        src="https://img.shields.io/badge/Storybook-2b2b2b?style=for-the-badge&amp;logo=storybook&amp;logoColor=white"
+        src="https://img.shields.io/badge/Storybook-2b2b2b?style=flat&amp;logo=storybook&amp;logoColor=white"
         alt="Storybook" />
       <img
-        src="https://img.shields.io/badge/Figma-2b2b2b?style=for-the-badge&amp;logo=figma&amp;logoColor=white"
+        src="https://img.shields.io/badge/Figma-2b2b2b?style=flat&amp;logo=figma&amp;logoColor=white"
         alt="Figma" />
       <img
-        src="https://img.shields.io/badge/Monorepo-2b2b2b?style=for-the-badge&amp;logo=turborepo&amp;logoColor=white"
+        src="https://img.shields.io/badge/Monorepo-2b2b2b?style=flat&amp;logo=turborepo&amp;logoColor=white"
         alt="Monorepo" />
       <img
-        src="https://img.shields.io/badge/shadcn%2Fui-000000?style=for-the-badge&amp;logo=shadcnui&amp;logoColor=white"
+        src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&amp;logo=shadcnui&amp;logoColor=white"
         alt="shadcn/ui" />
       <img
-        src="https://img.shields.io/badge/Mantine-3a3a3a?style=for-the-badge&amp;logo=mantine&amp;logoColor=white"
+        src="https://img.shields.io/badge/Mantine-3a3a3a?style=flat&amp;logo=mantine&amp;logoColor=white"
         alt="Mantine" />
       <img
-        src="https://img.shields.io/badge/Webflow-3a3a3a?style=for-the-badge&amp;logo=webflow&amp;logoColor=white"
+        src="https://img.shields.io/badge/Webflow-3a3a3a?style=flat&amp;logo=webflow&amp;logoColor=white"
         alt="Webflow" />
       <img
-        src="https://img.shields.io/badge/Spline-3a3a3a?style=for-the-badge&amp;logo=spline&amp;logoColor=white"
+        src="https://img.shields.io/badge/Spline-3a3a3a?style=flat&amp;logo=spline&amp;logoColor=white"
         alt="Spline" />
       <img
-        src="https://img.shields.io/badge/Photoshop-3a3a3a?style=for-the-badge&amp;logo=adobephotoshop&amp;logoColor=white"
+        src="https://img.shields.io/badge/Photoshop-3a3a3a?style=flat&amp;logo=adobephotoshop&amp;logoColor=white"
         alt="Photoshop" />
-      <img src="https://img.shields.io/badge/NgRx-2b2b2b?style=for-the-badge&amp;logo=ngrx&amp;logoColor=white" alt="NgRx" />
-      <img src="https://img.shields.io/badge/TanStack%20Query-2b2b2b?style=for-the-badge&amp;logo=reactquery&amp;logoColor=white" alt="TanStack Query" />
-      <img src="https://img.shields.io/badge/Radix%20UI-2b2b2b?style=for-the-badge&amp;logo=radixui&amp;logoColor=white" alt="Radix UI" />
-      <img src="https://img.shields.io/badge/Zod-2b2b2b?style=for-the-badge&amp;logo=zod&amp;logoColor=white" alt="Zod" />
+      <img src="https://img.shields.io/badge/NgRx-2b2b2b?style=flat&amp;logo=ngrx&amp;logoColor=white" alt="NgRx" />
+      <img src="https://img.shields.io/badge/TanStack%20Query-2b2b2b?style=flat&amp;logo=reactquery&amp;logoColor=white" alt="TanStack Query" />
+      <img src="https://img.shields.io/badge/Radix%20UI-2b2b2b?style=flat&amp;logo=radixui&amp;logoColor=white" alt="Radix UI" />
+      <img src="https://img.shields.io/badge/Zod-2b2b2b?style=flat&amp;logo=zod&amp;logoColor=white" alt="Zod" />
     </td>
     <td align="center" valign="top" width="50%">
       <h3>Backend &amp; APIs</h3>
       <img
-        src="https://img.shields.io/badge/Node.js-2b2b2b?style=for-the-badge&amp;logo=nodedotjs&amp;logoColor=white"
+        src="https://img.shields.io/badge/Node.js-2b2b2b?style=flat&amp;logo=nodedotjs&amp;logoColor=white"
         alt="Node.js" />
       <img
-        src="https://img.shields.io/badge/Express-2b2b2b?style=for-the-badge&amp;logo=express&amp;logoColor=white"
+        src="https://img.shields.io/badge/Express-2b2b2b?style=flat&amp;logo=express&amp;logoColor=white"
         alt="Express" />
       <img
-        src="https://img.shields.io/badge/PostgreSQL-2b2b2b?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white"
+        src="https://img.shields.io/badge/PostgreSQL-2b2b2b?style=flat&amp;logo=postgresql&amp;logoColor=white"
         alt="PostgreSQL" />
       <img
-        src="https://img.shields.io/badge/MongoDB-2b2b2b?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white"
+        src="https://img.shields.io/badge/MongoDB-2b2b2b?style=flat&amp;logo=mongodb&amp;logoColor=white"
         alt="MongoDB" />
       <img
-        src="https://img.shields.io/badge/Firebase-2b2b2b?style=for-the-badge&amp;logo=firebase&amp;logoColor=white"
+        src="https://img.shields.io/badge/Firebase-2b2b2b?style=flat&amp;logo=firebase&amp;logoColor=white"
         alt="Firebase" />
       <img
-        src="https://img.shields.io/badge/SurrealDB-2b2b2b?style=for-the-badge&amp;logo=surrealdb&amp;logoColor=white"
+        src="https://img.shields.io/badge/SurrealDB-2b2b2b?style=flat&amp;logo=surrealdb&amp;logoColor=white"
         alt="SurrealDB" />
       <img
-        src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&amp;logo=fastify&amp;logoColor=white"
+        src="https://img.shields.io/badge/Fastify-000000?style=flat&amp;logo=fastify&amp;logoColor=white"
         alt="Fastify" />
       <img
-        src="https://img.shields.io/badge/REST%20API-2b2b2b?style=for-the-badge&amp;logo=swagger&amp;logoColor=white"
+        src="https://img.shields.io/badge/REST%20API-2b2b2b?style=flat&amp;logo=swagger&amp;logoColor=white"
         alt="REST API" />
       <img
-        src="https://img.shields.io/badge/OpenAPI-2b2b2b?style=for-the-badge&amp;logo=openapiinitiative&amp;logoColor=white"
+        src="https://img.shields.io/badge/OpenAPI-2b2b2b?style=flat&amp;logo=openapiinitiative&amp;logoColor=white"
         alt="OpenAPI" />
       <img
-        src="https://img.shields.io/badge/WebSocket-111111?style=for-the-badge&amp;logo=socketdotio&amp;logoColor=white"
+        src="https://img.shields.io/badge/WebSocket-111111?style=flat&amp;logo=socketdotio&amp;logoColor=white"
         alt="WebSocket" />
       <img
-        src="https://img.shields.io/badge/Auth-3a3a3a?style=for-the-badge&amp;logo=auth0&amp;logoColor=white"
+        src="https://img.shields.io/badge/Auth-3a3a3a?style=flat&amp;logo=auth0&amp;logoColor=white"
         alt="Authentication" />
-      <img src="https://img.shields.io/badge/NestJS-2b2b2b?style=for-the-badge&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" />
-      <img src="https://img.shields.io/badge/Prisma-2b2b2b?style=for-the-badge&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
-      <img src="https://img.shields.io/badge/Redis-2b2b2b?style=for-the-badge&amp;logo=redis&amp;logoColor=white" alt="Redis" />
-      <img src="https://img.shields.io/badge/Cloudflare%20D1-2b2b2b?style=for-the-badge&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare D1" />
-      <img src="https://img.shields.io/badge/Keycloak-2b2b2b?style=for-the-badge&amp;logo=keycloak&amp;logoColor=white" alt="Keycloak" />
-      <img src="https://img.shields.io/badge/Clerk-2b2b2b?style=for-the-badge&amp;logo=clerk&amp;logoColor=white" alt="Clerk" />
-      <img src="https://img.shields.io/badge/Stripe-2b2b2b?style=for-the-badge&amp;logo=stripe&amp;logoColor=white" alt="Stripe" />
+      <img src="https://img.shields.io/badge/NestJS-2b2b2b?style=flat&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" />
+      <img src="https://img.shields.io/badge/Prisma-2b2b2b?style=flat&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Redis-2b2b2b?style=flat&amp;logo=redis&amp;logoColor=white" alt="Redis" />
+      <img src="https://img.shields.io/badge/Cloudflare%20D1-2b2b2b?style=flat&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare D1" />
+      <img src="https://img.shields.io/badge/Keycloak-2b2b2b?style=flat&amp;logo=keycloak&amp;logoColor=white" alt="Keycloak" />
+      <img src="https://img.shields.io/badge/Clerk-2b2b2b?style=flat&amp;logo=clerk&amp;logoColor=white" alt="Clerk" />
+      <img src="https://img.shields.io/badge/Stripe-2b2b2b?style=flat&amp;logo=stripe&amp;logoColor=white" alt="Stripe" />
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
       <h3>Platform &amp; Delivery</h3>
       <img
-        src="https://img.shields.io/badge/Docker-2b2b2b?style=for-the-badge&amp;logo=docker&amp;logoColor=white"
+        src="https://img.shields.io/badge/Docker-2b2b2b?style=flat&amp;logo=docker&amp;logoColor=white"
         alt="Docker" />
       <img
-        src="https://img.shields.io/badge/Nginx-2b2b2b?style=for-the-badge&amp;logo=nginx&amp;logoColor=white"
+        src="https://img.shields.io/badge/Nginx-2b2b2b?style=flat&amp;logo=nginx&amp;logoColor=white"
         alt="Nginx" />
       <img
-        src="https://img.shields.io/badge/Linux-2b2b2b?style=for-the-badge&amp;logo=linux&amp;logoColor=white"
+        src="https://img.shields.io/badge/Linux-2b2b2b?style=flat&amp;logo=linux&amp;logoColor=white"
         alt="Linux" />
       <img
-        src="https://img.shields.io/badge/Bash-2b2b2b?style=for-the-badge&amp;logo=gnubash&amp;logoColor=white"
+        src="https://img.shields.io/badge/Bash-2b2b2b?style=flat&amp;logo=gnubash&amp;logoColor=white"
         alt="Bash" />
       <img
-        src="https://img.shields.io/badge/Git-2b2b2b?style=for-the-badge&amp;logo=git&amp;logoColor=white"
+        src="https://img.shields.io/badge/Git-2b2b2b?style=flat&amp;logo=git&amp;logoColor=white"
         alt="Git" />
       <img
-        src="https://img.shields.io/badge/GitHub%20Actions-2b2b2b?style=for-the-badge&amp;logo=githubactions&amp;logoColor=white"
+        src="https://img.shields.io/badge/GitHub%20Actions-2b2b2b?style=flat&amp;logo=githubactions&amp;logoColor=white"
         alt="GitHub Actions" />
       <img
-        src="https://img.shields.io/badge/GitLab-2b2b2b?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white"
+        src="https://img.shields.io/badge/GitLab-2b2b2b?style=flat&amp;logo=gitlab&amp;logoColor=white"
         alt="GitLab" />
       <img
-        src="https://img.shields.io/badge/GitLab%20CI-2b2b2b?style=for-the-badge&amp;logo=gitlab&amp;logoColor=white"
+        src="https://img.shields.io/badge/GitLab%20CI-2b2b2b?style=flat&amp;logo=gitlab&amp;logoColor=white"
         alt="GitLab CI" />
       <img
-        src="https://img.shields.io/badge/AWS-2b2b2b?style=for-the-badge&amp;logo=amazonwebservices&amp;logoColor=white"
+        src="https://img.shields.io/badge/AWS-2b2b2b?style=flat&amp;logo=amazonwebservices&amp;logoColor=white"
         alt="AWS" />
       <img
-        src="https://img.shields.io/badge/AWS%20EC2-2b2b2b?style=for-the-badge&amp;logo=amazonec2&amp;logoColor=white"
+        src="https://img.shields.io/badge/AWS%20EC2-2b2b2b?style=flat&amp;logo=amazonec2&amp;logoColor=white"
         alt="AWS EC2" />
       <img
-        src="https://img.shields.io/badge/Traefik-3a3a3a?style=for-the-badge&amp;logo=traefikproxy&amp;logoColor=white"
+        src="https://img.shields.io/badge/Traefik-3a3a3a?style=flat&amp;logo=traefikproxy&amp;logoColor=white"
         alt="Traefik" />
       <img
-        src="https://img.shields.io/badge/pnpm-555555?style=for-the-badge&amp;logo=pnpm&amp;logoColor=white"
+        src="https://img.shields.io/badge/pnpm-555555?style=flat&amp;logo=pnpm&amp;logoColor=white"
         alt="pnpm" />
       <img
-        src="https://img.shields.io/badge/Coolify-3a3a3a?style=for-the-badge&amp;logo=coolify&amp;logoColor=white"
+        src="https://img.shields.io/badge/Coolify-3a3a3a?style=flat&amp;logo=coolify&amp;logoColor=white"
         alt="Coolify" />
       <img
-        src="https://img.shields.io/badge/Proxmox-2b2b2b?style=for-the-badge&amp;logo=proxmox&amp;logoColor=white"
+        src="https://img.shields.io/badge/Proxmox-2b2b2b?style=flat&amp;logo=proxmox&amp;logoColor=white"
         alt="Proxmox" />
       <img
-        src="https://img.shields.io/badge/Turborepo-2b2b2b?style=for-the-badge&amp;logo=turborepo&amp;logoColor=white"
+        src="https://img.shields.io/badge/Turborepo-2b2b2b?style=flat&amp;logo=turborepo&amp;logoColor=white"
         alt="Turborepo" />
       <img
-        src="https://img.shields.io/badge/Private%20npm-3a3a3a?style=for-the-badge&amp;logo=npm&amp;logoColor=white"
+        src="https://img.shields.io/badge/Private%20npm-3a3a3a?style=flat&amp;logo=npm&amp;logoColor=white"
         alt="Private npm registry" />
       <img
-        src="https://img.shields.io/badge/Teleport-3a3a3a?style=for-the-badge&amp;logo=teleport&amp;logoColor=white"
+        src="https://img.shields.io/badge/Teleport-3a3a3a?style=flat&amp;logo=teleport&amp;logoColor=white"
         alt="Teleport" />
       <img
-        src="https://img.shields.io/badge/Warpgate-3a3a3a?style=for-the-badge"
+        src="https://img.shields.io/badge/Warpgate-3a3a3a?style=flat"
         alt="Warpgate" />
-      <img src="https://img.shields.io/badge/Kubernetes-2b2b2b?style=for-the-badge&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Cloudflare%20Pages-2b2b2b?style=for-the-badge&amp;logo=cloudflarepages&amp;logoColor=white" alt="Cloudflare Pages" />
+      <img src="https://img.shields.io/badge/Kubernetes-2b2b2b?style=flat&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
+      <img src="https://img.shields.io/badge/Cloudflare%20Pages-2b2b2b?style=flat&amp;logo=cloudflarepages&amp;logoColor=white" alt="Cloudflare Pages" />
     </td>
     <td align="center" valign="top" width="50%">
       <h3>Quality &amp; Observability</h3>
       <img
-        src="https://img.shields.io/badge/Vitest-2b2b2b?style=for-the-badge&amp;logo=vitest&amp;logoColor=white"
+        src="https://img.shields.io/badge/Vitest-2b2b2b?style=flat&amp;logo=vitest&amp;logoColor=white"
         alt="Vitest" />
       <img
-        src="https://img.shields.io/badge/Cypress-2b2b2b?style=for-the-badge&amp;logo=cypress&amp;logoColor=white"
+        src="https://img.shields.io/badge/Cypress-2b2b2b?style=flat&amp;logo=cypress&amp;logoColor=white"
         alt="Cypress" />
       <img
-        src="https://img.shields.io/badge/Postman-2b2b2b?style=for-the-badge&amp;logo=postman&amp;logoColor=white"
+        src="https://img.shields.io/badge/Postman-2b2b2b?style=flat&amp;logo=postman&amp;logoColor=white"
         alt="Postman" />
       <img
-        src="https://img.shields.io/badge/Webpack-2b2b2b?style=for-the-badge&amp;logo=webpack&amp;logoColor=white"
+        src="https://img.shields.io/badge/Webpack-2b2b2b?style=flat&amp;logo=webpack&amp;logoColor=white"
         alt="Webpack" />
       <img
-        src="https://img.shields.io/badge/Babel-2b2b2b?style=for-the-badge&amp;logo=babel&amp;logoColor=white"
+        src="https://img.shields.io/badge/Babel-2b2b2b?style=flat&amp;logo=babel&amp;logoColor=white"
         alt="Babel" />
       <img
-        src="https://img.shields.io/badge/Android%20Studio-2b2b2b?style=for-the-badge&amp;logo=androidstudio&amp;logoColor=white"
+        src="https://img.shields.io/badge/Android%20Studio-2b2b2b?style=flat&amp;logo=androidstudio&amp;logoColor=white"
         alt="Android Studio" />
       <img
-        src="https://img.shields.io/badge/Kotlin-2b2b2b?style=for-the-badge&amp;logo=kotlin&amp;logoColor=white"
+        src="https://img.shields.io/badge/Kotlin-2b2b2b?style=flat&amp;logo=kotlin&amp;logoColor=white"
         alt="Kotlin" />
       <img
-        src="https://img.shields.io/badge/Jetpack%20Compose-2b2b2b?style=for-the-badge&amp;logo=jetpackcompose&amp;logoColor=white"
+        src="https://img.shields.io/badge/Jetpack%20Compose-2b2b2b?style=flat&amp;logo=jetpackcompose&amp;logoColor=white"
         alt="Jetpack Compose" />
       <img
-        src="https://img.shields.io/badge/OpenTelemetry-000000?style=for-the-badge&amp;logo=opentelemetry&amp;logoColor=white"
+        src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat&amp;logo=opentelemetry&amp;logoColor=white"
         alt="OpenTelemetry" />
       <img
-        src="https://img.shields.io/badge/SigNoz-555555?style=for-the-badge&amp;logo=signoz&amp;logoColor=white"
+        src="https://img.shields.io/badge/SigNoz-555555?style=flat&amp;logo=signoz&amp;logoColor=white"
         alt="SigNoz" />
       <img
-        src="https://img.shields.io/badge/Graylog-3a3a3a?style=for-the-badge&amp;logo=graylog&amp;logoColor=white"
+        src="https://img.shields.io/badge/Graylog-3a3a3a?style=flat&amp;logo=graylog&amp;logoColor=white"
         alt="Graylog" />
       <img
-        src="https://img.shields.io/badge/Wazuh-2b2b2b?style=for-the-badge&amp;logo=wazuh&amp;logoColor=white"
+        src="https://img.shields.io/badge/Wazuh-2b2b2b?style=flat&amp;logo=wazuh&amp;logoColor=white"
         alt="Wazuh" />
       <img
-        src="https://img.shields.io/badge/Filebeat-2b2b2b?style=for-the-badge&amp;logo=elastic&amp;logoColor=white"
+        src="https://img.shields.io/badge/Filebeat-2b2b2b?style=flat&amp;logo=elastic&amp;logoColor=white"
         alt="Filebeat" />
       <img
-        src="https://img.shields.io/badge/SIEM-3a3a3a?style=for-the-badge"
+        src="https://img.shields.io/badge/SIEM-3a3a3a?style=flat"
         alt="SIEM" />
-      <img src="https://img.shields.io/badge/Testing%20Library-2b2b2b?style=for-the-badge&amp;logo=testinglibrary&amp;logoColor=white" alt="Testing Library" />
-      <img src="https://img.shields.io/badge/Claude%20Code-2b2b2b?style=for-the-badge&amp;logo=claude&amp;logoColor=white" alt="Claude Code" />
+      <img src="https://img.shields.io/badge/Testing%20Library-2b2b2b?style=flat&amp;logo=testinglibrary&amp;logoColor=white" alt="Testing Library" />
+      <img src="https://img.shields.io/badge/Claude%20Code-2b2b2b?style=flat&amp;logo=claude&amp;logoColor=white" alt="Claude Code" />
     </td>
   </tr>
 </table>
@@ -630,19 +609,19 @@
     width="120" />
   <br />
   <img
-    src="https://img.shields.io/badge/Clean%20Architecture-000000?style=for-the-badge"
+    src="https://img.shields.io/badge/Clean%20Architecture-000000?style=flat"
     alt="Clean Architecture" />
   <img
-    src="https://img.shields.io/badge/Performance-555555?style=for-the-badge"
+    src="https://img.shields.io/badge/Performance-555555?style=flat"
     alt="Performance" />
   <img
-    src="https://img.shields.io/badge/Production%20Ownership-2b2b2b?style=for-the-badge"
+    src="https://img.shields.io/badge/Production%20Ownership-2b2b2b?style=flat"
     alt="Production Ownership" />
   <img
-    src="https://img.shields.io/badge/Security%20Hardening-3a3a3a?style=for-the-badge"
+    src="https://img.shields.io/badge/Security%20Hardening-3a3a3a?style=flat"
     alt="Security Hardening" />
   <img
-    src="https://img.shields.io/badge/Developer%20Experience-555555?style=for-the-badge"
+    src="https://img.shields.io/badge/Developer%20Experience-555555?style=flat"
     alt="Developer Experience" />
 </div>
 
@@ -650,7 +629,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;section=footer&amp;color=0:555555,55:2b2b2b,100:000000"
+    src="https://capsule-render.vercel.app/api?type=rounded&amp;height=130&amp;section=footer&amp;color=0:555555,55:2b2b2b,100:000000"
     alt="Footer wave"
     width="100%" />
 </div>
