@@ -307,43 +307,43 @@
     width="260" />
   <br />
   <h3>Frontend Foundation</h3>
-  <img
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img
     src="https://img.shields.io/badge/HTML5-2b2b2b?style=flat&amp;logo=html5&amp;logoColor=white"
-    alt="HTML5" />
-  <img
+    alt="HTML5" /></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img
     src="https://img.shields.io/badge/CSS3-2b2b2b?style=flat&amp;logo=css&amp;logoColor=white"
-    alt="CSS3" />
-  <img
+    alt="CSS3" /></a>
+  <a href="https://sass-lang.com/"><img
     src="https://img.shields.io/badge/Sass-2b2b2b?style=flat&amp;logo=sass&amp;logoColor=white"
-    alt="Sass" />
-  <img
+    alt="Sass" /></a>
+  <a href="https://tailwindcss.com/"><img
     src="https://img.shields.io/badge/Tailwind-2b2b2b?style=flat&amp;logo=tailwindcss&amp;logoColor=white"
-    alt="Tailwind CSS" />
+    alt="Tailwind CSS" /></a>
   <br />
-  <img
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img
     src="https://img.shields.io/badge/JavaScript-3a3a3a?style=flat&amp;logo=javascript&amp;logoColor=white"
-    alt="JavaScript" />
-  <img
+    alt="JavaScript" /></a>
+  <a href="https://www.typescriptlang.org/"><img
     src="https://img.shields.io/badge/TypeScript-3a3a3a?style=flat&amp;logo=typescript&amp;logoColor=white"
-    alt="TypeScript" />
+    alt="TypeScript" /></a>
   <br />
-  <img
+  <a href="https://react.dev/"><img
     src="https://img.shields.io/badge/React-111111?style=flat&amp;logo=react&amp;logoColor=white"
-    alt="React" />
-  <img
+    alt="React" /></a>
+  <a href="https://nextjs.org/"><img
     src="https://img.shields.io/badge/Next.js-111111?style=flat&amp;logo=nextdotjs&amp;logoColor=white"
-    alt="Next.js" />
-  <img
+    alt="Next.js" /></a>
+  <a href="https://preactjs.com/"><img
     src="https://img.shields.io/badge/Preact-111111?style=flat&amp;logo=preact&amp;logoColor=white"
-    alt="Preact" />
-  <img
+    alt="Preact" /></a>
+  <a href="https://vuejs.org/"><img
     src="https://img.shields.io/badge/Vue-111111?style=flat&amp;logo=vuedotjs&amp;logoColor=white"
-    alt="Vue" />
-  <img
+    alt="Vue" /></a>
+  <a href="https://vite.dev/"><img
     src="https://img.shields.io/badge/Vite-111111?style=flat&amp;logo=vite&amp;logoColor=white"
-    alt="Vite" />
-  <img src="https://img.shields.io/badge/SvelteKit-2b2b2b?style=flat&amp;logo=svelte&amp;logoColor=white" alt="SvelteKit" />
-  <img src="https://img.shields.io/badge/Angular-2b2b2b?style=flat&amp;logo=angular&amp;logoColor=white" alt="Angular" />
+    alt="Vite" /></a>
+  <a href="https://svelte.dev/docs/kit"><img src="https://img.shields.io/badge/SvelteKit-2b2b2b?style=flat&amp;logo=svelte&amp;logoColor=white" alt="SvelteKit" /></a>
+  <a href="https://angular.dev/"><img src="https://img.shields.io/badge/Angular-2b2b2b?style=flat&amp;logo=angular&amp;logoColor=white" alt="Angular" /></a>
 </div>
 
 <br />
@@ -352,194 +352,194 @@
   <tr>
     <td align="center" valign="top" width="50%">
       <h3>Architecture &amp; UI</h3>
-      <img
+      <a href="https://redux.js.org/"><img
         src="https://img.shields.io/badge/Redux-2b2b2b?style=flat&amp;logo=redux&amp;logoColor=white"
-        alt="Redux" />
-      <img
+        alt="Redux" /></a>
+      <a href="https://redux-toolkit.js.org/"><img
         src="https://img.shields.io/badge/Redux%20Toolkit-2b2b2b?style=flat&amp;logo=redux&amp;logoColor=white"
-        alt="Redux Toolkit" />
-      <img
+        alt="Redux Toolkit" /></a>
+      <a href="https://mui.com/material-ui/"><img
         src="https://img.shields.io/badge/Material%20UI-2b2b2b?style=flat&amp;logo=mui&amp;logoColor=white"
-        alt="Material UI" />
-      <img
+        alt="Material UI" /></a>
+      <a href="https://storybook.js.org/"><img
         src="https://img.shields.io/badge/Storybook-2b2b2b?style=flat&amp;logo=storybook&amp;logoColor=white"
-        alt="Storybook" />
-      <img
+        alt="Storybook" /></a>
+      <a href="https://www.figma.com/"><img
         src="https://img.shields.io/badge/Figma-2b2b2b?style=flat&amp;logo=figma&amp;logoColor=white"
-        alt="Figma" />
-      <img
+        alt="Figma" /></a>
+      <a href="https://monorepo.tools/"><img
         src="https://img.shields.io/badge/Monorepo-2b2b2b?style=flat&amp;logo=turborepo&amp;logoColor=white"
-        alt="Monorepo" />
-      <img
+        alt="Monorepo" /></a>
+      <a href="https://ui.shadcn.com/"><img
         src="https://img.shields.io/badge/shadcn%2Fui-000000?style=flat&amp;logo=shadcnui&amp;logoColor=white"
-        alt="shadcn/ui" />
-      <img
+        alt="shadcn/ui" /></a>
+      <a href="https://mantine.dev/"><img
         src="https://img.shields.io/badge/Mantine-3a3a3a?style=flat&amp;logo=mantine&amp;logoColor=white"
-        alt="Mantine" />
-      <img
+        alt="Mantine" /></a>
+      <a href="https://webflow.com/"><img
         src="https://img.shields.io/badge/Webflow-3a3a3a?style=flat&amp;logo=webflow&amp;logoColor=white"
-        alt="Webflow" />
-      <img
+        alt="Webflow" /></a>
+      <a href="https://spline.design/"><img
         src="https://img.shields.io/badge/Spline-3a3a3a?style=flat&amp;logo=spline&amp;logoColor=white"
-        alt="Spline" />
-      <img
+        alt="Spline" /></a>
+      <a href="https://www.adobe.com/products/photoshop.html"><img
         src="https://img.shields.io/badge/Photoshop-3a3a3a?style=flat&amp;logo=adobephotoshop&amp;logoColor=white"
-        alt="Photoshop" />
-      <img src="https://img.shields.io/badge/NgRx-2b2b2b?style=flat&amp;logo=ngrx&amp;logoColor=white" alt="NgRx" />
-      <img src="https://img.shields.io/badge/TanStack%20Query-2b2b2b?style=flat&amp;logo=reactquery&amp;logoColor=white" alt="TanStack Query" />
-      <img src="https://img.shields.io/badge/Radix%20UI-2b2b2b?style=flat&amp;logo=radixui&amp;logoColor=white" alt="Radix UI" />
-      <img src="https://img.shields.io/badge/Zod-2b2b2b?style=flat&amp;logo=zod&amp;logoColor=white" alt="Zod" />
+        alt="Photoshop" /></a>
+      <a href="https://ngrx.io/"><img src="https://img.shields.io/badge/NgRx-2b2b2b?style=flat&amp;logo=ngrx&amp;logoColor=white" alt="NgRx" /></a>
+      <a href="https://tanstack.com/query"><img src="https://img.shields.io/badge/TanStack%20Query-2b2b2b?style=flat&amp;logo=reactquery&amp;logoColor=white" alt="TanStack Query" /></a>
+      <a href="https://www.radix-ui.com/"><img src="https://img.shields.io/badge/Radix%20UI-2b2b2b?style=flat&amp;logo=radixui&amp;logoColor=white" alt="Radix UI" /></a>
+      <a href="https://zod.dev/"><img src="https://img.shields.io/badge/Zod-2b2b2b?style=flat&amp;logo=zod&amp;logoColor=white" alt="Zod" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <h3>Backend &amp; APIs</h3>
-      <img
+      <a href="https://nodejs.org/"><img
         src="https://img.shields.io/badge/Node.js-2b2b2b?style=flat&amp;logo=nodedotjs&amp;logoColor=white"
-        alt="Node.js" />
-      <img
+        alt="Node.js" /></a>
+      <a href="https://expressjs.com/"><img
         src="https://img.shields.io/badge/Express-2b2b2b?style=flat&amp;logo=express&amp;logoColor=white"
-        alt="Express" />
-      <img
+        alt="Express" /></a>
+      <a href="https://www.postgresql.org/"><img
         src="https://img.shields.io/badge/PostgreSQL-2b2b2b?style=flat&amp;logo=postgresql&amp;logoColor=white"
-        alt="PostgreSQL" />
-      <img
+        alt="PostgreSQL" /></a>
+      <a href="https://www.mongodb.com/"><img
         src="https://img.shields.io/badge/MongoDB-2b2b2b?style=flat&amp;logo=mongodb&amp;logoColor=white"
-        alt="MongoDB" />
-      <img
+        alt="MongoDB" /></a>
+      <a href="https://firebase.google.com/"><img
         src="https://img.shields.io/badge/Firebase-2b2b2b?style=flat&amp;logo=firebase&amp;logoColor=white"
-        alt="Firebase" />
-      <img
+        alt="Firebase" /></a>
+      <a href="https://surrealdb.com/"><img
         src="https://img.shields.io/badge/SurrealDB-2b2b2b?style=flat&amp;logo=surrealdb&amp;logoColor=white"
-        alt="SurrealDB" />
-      <img
+        alt="SurrealDB" /></a>
+      <a href="https://fastify.dev/"><img
         src="https://img.shields.io/badge/Fastify-000000?style=flat&amp;logo=fastify&amp;logoColor=white"
-        alt="Fastify" />
-      <img
+        alt="Fastify" /></a>
+      <a href="https://developer.mozilla.org/en-US/docs/Glossary/REST"><img
         src="https://img.shields.io/badge/REST%20API-2b2b2b?style=flat&amp;logo=swagger&amp;logoColor=white"
-        alt="REST API" />
-      <img
+        alt="REST API" /></a>
+      <a href="https://www.openapis.org/"><img
         src="https://img.shields.io/badge/OpenAPI-2b2b2b?style=flat&amp;logo=openapiinitiative&amp;logoColor=white"
-        alt="OpenAPI" />
-      <img
+        alt="OpenAPI" /></a>
+      <a href="https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API"><img
         src="https://img.shields.io/badge/WebSocket-111111?style=flat&amp;logo=socketdotio&amp;logoColor=white"
-        alt="WebSocket" />
-      <img
+        alt="WebSocket" /></a>
+      <a href="https://oauth.net/2/"><img
         src="https://img.shields.io/badge/Auth-3a3a3a?style=flat&amp;logo=auth0&amp;logoColor=white"
-        alt="Authentication" />
-      <img src="https://img.shields.io/badge/NestJS-2b2b2b?style=flat&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" />
-      <img src="https://img.shields.io/badge/Prisma-2b2b2b?style=flat&amp;logo=prisma&amp;logoColor=white" alt="Prisma" />
-      <img src="https://img.shields.io/badge/Redis-2b2b2b?style=flat&amp;logo=redis&amp;logoColor=white" alt="Redis" />
-      <img src="https://img.shields.io/badge/Cloudflare%20D1-2b2b2b?style=flat&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare D1" />
-      <img src="https://img.shields.io/badge/Keycloak-2b2b2b?style=flat&amp;logo=keycloak&amp;logoColor=white" alt="Keycloak" />
-      <img src="https://img.shields.io/badge/Clerk-2b2b2b?style=flat&amp;logo=clerk&amp;logoColor=white" alt="Clerk" />
-      <img src="https://img.shields.io/badge/Stripe-2b2b2b?style=flat&amp;logo=stripe&amp;logoColor=white" alt="Stripe" />
+        alt="Authentication" /></a>
+      <a href="https://nestjs.com/"><img src="https://img.shields.io/badge/NestJS-2b2b2b?style=flat&amp;logo=nestjs&amp;logoColor=white" alt="NestJS" /></a>
+      <a href="https://www.prisma.io/"><img src="https://img.shields.io/badge/Prisma-2b2b2b?style=flat&amp;logo=prisma&amp;logoColor=white" alt="Prisma" /></a>
+      <a href="https://redis.io/"><img src="https://img.shields.io/badge/Redis-2b2b2b?style=flat&amp;logo=redis&amp;logoColor=white" alt="Redis" /></a>
+      <a href="https://developers.cloudflare.com/d1/"><img src="https://img.shields.io/badge/Cloudflare%20D1-2b2b2b?style=flat&amp;logo=cloudflare&amp;logoColor=white" alt="Cloudflare D1" /></a>
+      <a href="https://www.keycloak.org/"><img src="https://img.shields.io/badge/Keycloak-2b2b2b?style=flat&amp;logo=keycloak&amp;logoColor=white" alt="Keycloak" /></a>
+      <a href="https://clerk.com/"><img src="https://img.shields.io/badge/Clerk-2b2b2b?style=flat&amp;logo=clerk&amp;logoColor=white" alt="Clerk" /></a>
+      <a href="https://stripe.com/"><img src="https://img.shields.io/badge/Stripe-2b2b2b?style=flat&amp;logo=stripe&amp;logoColor=white" alt="Stripe" /></a>
     </td>
   </tr>
   <tr>
     <td align="center" valign="top" width="50%">
       <h3>Platform &amp; Delivery</h3>
-      <img
+      <a href="https://www.docker.com/"><img
         src="https://img.shields.io/badge/Docker-2b2b2b?style=flat&amp;logo=docker&amp;logoColor=white"
-        alt="Docker" />
-      <img
+        alt="Docker" /></a>
+      <a href="https://nginx.org/"><img
         src="https://img.shields.io/badge/Nginx-2b2b2b?style=flat&amp;logo=nginx&amp;logoColor=white"
-        alt="Nginx" />
-      <img
+        alt="Nginx" /></a>
+      <a href="https://www.kernel.org/"><img
         src="https://img.shields.io/badge/Linux-2b2b2b?style=flat&amp;logo=linux&amp;logoColor=white"
-        alt="Linux" />
-      <img
+        alt="Linux" /></a>
+      <a href="https://www.gnu.org/software/bash/"><img
         src="https://img.shields.io/badge/Bash-2b2b2b?style=flat&amp;logo=gnubash&amp;logoColor=white"
-        alt="Bash" />
-      <img
+        alt="Bash" /></a>
+      <a href="https://git-scm.com/"><img
         src="https://img.shields.io/badge/Git-2b2b2b?style=flat&amp;logo=git&amp;logoColor=white"
-        alt="Git" />
-      <img
+        alt="Git" /></a>
+      <a href="https://github.com/features/actions"><img
         src="https://img.shields.io/badge/GitHub%20Actions-2b2b2b?style=flat&amp;logo=githubactions&amp;logoColor=white"
-        alt="GitHub Actions" />
-      <img
+        alt="GitHub Actions" /></a>
+      <a href="https://about.gitlab.com/"><img
         src="https://img.shields.io/badge/GitLab-2b2b2b?style=flat&amp;logo=gitlab&amp;logoColor=white"
-        alt="GitLab" />
-      <img
+        alt="GitLab" /></a>
+      <a href="https://docs.gitlab.com/ci/"><img
         src="https://img.shields.io/badge/GitLab%20CI-2b2b2b?style=flat&amp;logo=gitlab&amp;logoColor=white"
-        alt="GitLab CI" />
-      <img
+        alt="GitLab CI" /></a>
+      <a href="https://aws.amazon.com/"><img
         src="https://img.shields.io/badge/AWS-2b2b2b?style=flat&amp;logo=amazonwebservices&amp;logoColor=white"
-        alt="AWS" />
-      <img
+        alt="AWS" /></a>
+      <a href="https://aws.amazon.com/ec2/"><img
         src="https://img.shields.io/badge/AWS%20EC2-2b2b2b?style=flat&amp;logo=amazonec2&amp;logoColor=white"
-        alt="AWS EC2" />
-      <img
+        alt="AWS EC2" /></a>
+      <a href="https://traefik.io/traefik/"><img
         src="https://img.shields.io/badge/Traefik-3a3a3a?style=flat&amp;logo=traefikproxy&amp;logoColor=white"
-        alt="Traefik" />
-      <img
+        alt="Traefik" /></a>
+      <a href="https://pnpm.io/"><img
         src="https://img.shields.io/badge/pnpm-555555?style=flat&amp;logo=pnpm&amp;logoColor=white"
-        alt="pnpm" />
-      <img
+        alt="pnpm" /></a>
+      <a href="https://coolify.io/"><img
         src="https://img.shields.io/badge/Coolify-3a3a3a?style=flat&amp;logo=coolify&amp;logoColor=white"
-        alt="Coolify" />
-      <img
+        alt="Coolify" /></a>
+      <a href="https://www.proxmox.com/"><img
         src="https://img.shields.io/badge/Proxmox-2b2b2b?style=flat&amp;logo=proxmox&amp;logoColor=white"
-        alt="Proxmox" />
-      <img
+        alt="Proxmox" /></a>
+      <a href="https://turborepo.com/"><img
         src="https://img.shields.io/badge/Turborepo-2b2b2b?style=flat&amp;logo=turborepo&amp;logoColor=white"
-        alt="Turborepo" />
-      <img
+        alt="Turborepo" /></a>
+      <a href="https://docs.gitlab.com/user/packages/npm_registry/"><img
         src="https://img.shields.io/badge/Private%20npm-3a3a3a?style=flat&amp;logo=npm&amp;logoColor=white"
-        alt="Private npm registry" />
-      <img
+        alt="Private npm registry" /></a>
+      <a href="https://goteleport.com/"><img
         src="https://img.shields.io/badge/Teleport-3a3a3a?style=flat&amp;logo=teleport&amp;logoColor=white"
-        alt="Teleport" />
-      <img
+        alt="Teleport" /></a>
+      <a href="https://github.com/warp-tech/warpgate"><img
         src="https://img.shields.io/badge/Warpgate-3a3a3a?style=flat"
-        alt="Warpgate" />
-      <img src="https://img.shields.io/badge/Kubernetes-2b2b2b?style=flat&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" />
-      <img src="https://img.shields.io/badge/Cloudflare%20Pages-2b2b2b?style=flat&amp;logo=cloudflarepages&amp;logoColor=white" alt="Cloudflare Pages" />
+        alt="Warpgate" /></a>
+      <a href="https://kubernetes.io/"><img src="https://img.shields.io/badge/Kubernetes-2b2b2b?style=flat&amp;logo=kubernetes&amp;logoColor=white" alt="Kubernetes" /></a>
+      <a href="https://pages.cloudflare.com/"><img src="https://img.shields.io/badge/Cloudflare%20Pages-2b2b2b?style=flat&amp;logo=cloudflarepages&amp;logoColor=white" alt="Cloudflare Pages" /></a>
     </td>
     <td align="center" valign="top" width="50%">
       <h3>Quality &amp; Observability</h3>
-      <img
+      <a href="https://vitest.dev/"><img
         src="https://img.shields.io/badge/Vitest-2b2b2b?style=flat&amp;logo=vitest&amp;logoColor=white"
-        alt="Vitest" />
-      <img
+        alt="Vitest" /></a>
+      <a href="https://www.cypress.io/"><img
         src="https://img.shields.io/badge/Cypress-2b2b2b?style=flat&amp;logo=cypress&amp;logoColor=white"
-        alt="Cypress" />
-      <img
+        alt="Cypress" /></a>
+      <a href="https://www.postman.com/"><img
         src="https://img.shields.io/badge/Postman-2b2b2b?style=flat&amp;logo=postman&amp;logoColor=white"
-        alt="Postman" />
-      <img
+        alt="Postman" /></a>
+      <a href="https://webpack.js.org/"><img
         src="https://img.shields.io/badge/Webpack-2b2b2b?style=flat&amp;logo=webpack&amp;logoColor=white"
-        alt="Webpack" />
-      <img
+        alt="Webpack" /></a>
+      <a href="https://babeljs.io/"><img
         src="https://img.shields.io/badge/Babel-2b2b2b?style=flat&amp;logo=babel&amp;logoColor=white"
-        alt="Babel" />
-      <img
+        alt="Babel" /></a>
+      <a href="https://developer.android.com/studio"><img
         src="https://img.shields.io/badge/Android%20Studio-2b2b2b?style=flat&amp;logo=androidstudio&amp;logoColor=white"
-        alt="Android Studio" />
-      <img
+        alt="Android Studio" /></a>
+      <a href="https://kotlinlang.org/"><img
         src="https://img.shields.io/badge/Kotlin-2b2b2b?style=flat&amp;logo=kotlin&amp;logoColor=white"
-        alt="Kotlin" />
-      <img
+        alt="Kotlin" /></a>
+      <a href="https://developer.android.com/compose"><img
         src="https://img.shields.io/badge/Jetpack%20Compose-2b2b2b?style=flat&amp;logo=jetpackcompose&amp;logoColor=white"
-        alt="Jetpack Compose" />
-      <img
+        alt="Jetpack Compose" /></a>
+      <a href="https://opentelemetry.io/"><img
         src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat&amp;logo=opentelemetry&amp;logoColor=white"
-        alt="OpenTelemetry" />
-      <img
+        alt="OpenTelemetry" /></a>
+      <a href="https://signoz.io/"><img
         src="https://img.shields.io/badge/SigNoz-555555?style=flat&amp;logo=signoz&amp;logoColor=white"
-        alt="SigNoz" />
-      <img
+        alt="SigNoz" /></a>
+      <a href="https://graylog.org/"><img
         src="https://img.shields.io/badge/Graylog-3a3a3a?style=flat&amp;logo=graylog&amp;logoColor=white"
-        alt="Graylog" />
-      <img
+        alt="Graylog" /></a>
+      <a href="https://wazuh.com/"><img
         src="https://img.shields.io/badge/Wazuh-2b2b2b?style=flat&amp;logo=wazuh&amp;logoColor=white"
-        alt="Wazuh" />
-      <img
+        alt="Wazuh" /></a>
+      <a href="https://www.elastic.co/beats/filebeat"><img
         src="https://img.shields.io/badge/Filebeat-2b2b2b?style=flat&amp;logo=elastic&amp;logoColor=white"
-        alt="Filebeat" />
-      <img
+        alt="Filebeat" /></a>
+      <a href="https://en.wikipedia.org/wiki/Security_information_and_event_management"><img
         src="https://img.shields.io/badge/SIEM-3a3a3a?style=flat"
-        alt="SIEM" />
-      <img src="https://img.shields.io/badge/Testing%20Library-2b2b2b?style=flat&amp;logo=testinglibrary&amp;logoColor=white" alt="Testing Library" />
-      <img src="https://img.shields.io/badge/Claude%20Code-2b2b2b?style=flat&amp;logo=claude&amp;logoColor=white" alt="Claude Code" />
+        alt="SIEM" /></a>
+      <a href="https://testing-library.com/"><img src="https://img.shields.io/badge/Testing%20Library-2b2b2b?style=flat&amp;logo=testinglibrary&amp;logoColor=white" alt="Testing Library" /></a>
+      <a href="https://www.anthropic.com/claude-code"><img src="https://img.shields.io/badge/Claude%20Code-2b2b2b?style=flat&amp;logo=claude&amp;logoColor=white" alt="Claude Code" /></a>
     </td>
   </tr>
 </table>
