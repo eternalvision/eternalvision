@@ -48,7 +48,7 @@
         </a>
       </p>
       <a href="https://spotify-widget.eternalvision.cc/open">
-        <img src="https://spotify-widget.eternalvision.cc/card.svg?cover-bleed=true&cover-blur=true&hide=label%2Clogo%2Cprogress%2Cwave-progress&cover-colors=true" alt="Spotify">
+        <img src="https://spotify-widget.eternalvision.cc/card.svg?cover-blur=true&hide=label%2Clogo%2Cprogress&cover-bleed=true&cover-colors=true&layout=square" alt="Spotify">
       </a>
       <p>
         <a href="https://open.spotify.com/user/31csja3bnd7oq3igyhi5xauxdceu">
