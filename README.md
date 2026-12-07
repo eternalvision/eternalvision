@@ -20,6 +20,10 @@
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://github.com/sponsors/eternalvision"><img src="https://img.shields.io/badge/Sponsor-2b2b2b?style=flat&amp;logo=githubsponsors&amp;logoColor=EA4AAA" alt="Sponsor eternalvision" /></a>
+</p>
+
 <br />
 
 
