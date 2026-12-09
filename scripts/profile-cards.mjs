@@ -30,7 +30,8 @@ const languageColors = {
 };
 const fallbackColor = '#8b949e';
 const font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
-const theme = { background: '#0d1117', border: '#30363d', title: '#e6edf3', text: '#9198a1', accent: '#d0d7de' };
+// Colours from the profile photo: navy shadows, the blue light, the cyan screen and the warm lamp.
+const theme = { background: '#0b1228', border: '#1d2a56', title: '#e3e8f2', text: '#8e98b2', accent: '#82a1f6' };
 
 const headers = {
   accept: 'application/vnd.github+json',
@@ -156,7 +157,7 @@ const frame = (width, height, body) =>
   '</svg>';
 
 const repoIcon = (x, y) =>
-  `<path transform="translate(${x} ${y})" fill="${theme.text}" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>`;
+  `<path transform="translate(${x} ${y})" fill="${theme.accent}" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>`;
 
 const starIcon = (x, y) =>
   `<path transform="translate(${x} ${y})" fill="${theme.text}" d="M8 .25a.75.75 0 0 1 .673.418l1.882 3.815 4.21.612a.75.75 0 0 1 .416 1.279l-3.046 2.97.719 4.192a.751.751 0 0 1-1.088.791L8 12.347l-3.766 1.98a.75.75 0 0 1-1.088-.79l.72-4.194L.818 6.374a.75.75 0 0 1 .416-1.28l4.21-.611L7.327.668A.75.75 0 0 1 8 .25Z"/>`;
@@ -261,7 +262,7 @@ const isoCalendar = (github, gitlab) => {
   const width = 480;
   const originX = (width - (weeks + 7) * a) / 2 + 7 * a;
   const originY = 70 + maxHeight;
-  const shades = ['#21262d', '#3d444d', '#656c76', '#9198a1', '#d0d7de'];
+  const shades = ['#16224a', '#1d2a56', '#2c4188', '#82a1f6', '#5ad0e7'];
   const cells = days
     .map((day, index) => ({ ...day, week: Math.floor(index / 7), weekday: index % 7 }))
     .sort((left, right) => left.week + left.weekday - (right.week + right.weekday))
