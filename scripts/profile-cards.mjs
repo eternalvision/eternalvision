@@ -14,24 +14,11 @@ const featured = [
 const outDir = process.argv[2] ?? 'dist';
 const token = process.env.GITHUB_TOKEN;
 
-const languageColors = {
-  TypeScript: '#3178c6',
-  JavaScript: '#f1e05a',
-  Svelte: '#ff3e00',
-  HTML: '#e34c26',
-  CSS: '#563d7c',
-  SCSS: '#c6538c',
-  Kotlin: '#a97bff',
-  Vue: '#41b883',
-  Python: '#3572a5',
-  Shell: '#89e051',
-  Dockerfile: '#384d54',
-  Astro: '#ff5a03',
-};
-const fallbackColor = '#8b949e';
+// Monochrome languages: the largest share is the darkest grey.
+const languageShades = ['#1d1d1f', '#3a3a3c', '#636366', '#8e8e93', '#aeaeb2', '#c7c7cc'];
 const font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
-// Colours from the profile photo, used evenly: the blue light, the cyan screen and the warm lamp on a neutral dark.
-const theme = { background: '#0d0f15', border: '#252933', title: '#e8eaf0', text: '#9097a8', accent: '#82a1f6' };
+// Light monochrome in the style of Apple: #f5f5f7 surfaces, #1d1d1f ink, system greys.
+const theme = { background: '#f5f5f7', border: '#d2d2d7', title: '#1d1d1f', text: '#6e6e73', accent: '#1d1d1f' };
 
 const headers = {
   accept: 'application/vnd.github+json',
@@ -170,7 +157,7 @@ const repoCard = (repo, description) => {
   const height = 130;
   const lines = wrap(description ?? 'No description.', 58, 2);
   const language = repo.language ?? 'Other';
-  const color = languageColors[language] ?? fallbackColor;
+  const color = theme.title;
   const text =
     `<clipPath id="description"><rect x="20" y="44" width="${width - 40}" height="40"/></clipPath>` +
     `<g clip-path="url(#description)">` +
@@ -216,9 +203,9 @@ const statsCard = ({ repos, stars, followers, contributions, languages }) => {
   const barWidth = width - 40;
   let x = 20;
   const bar = languages
-    .map(([name, bytes]) => {
+    .map(([, bytes], index) => {
       const part = (bytes / total) * barWidth;
-      const rect = `<rect x="${x.toFixed(2)}" y="${barY}" width="${part.toFixed(2)}" height="8" fill="${languageColors[name] ?? fallbackColor}"/>`;
+      const rect = `<rect x="${x.toFixed(2)}" y="${barY}" width="${part.toFixed(2)}" height="8" fill="${languageShades[index] ?? languageShades.at(-1)}"/>`;
       x += part;
       return rect;
     })
@@ -228,7 +215,7 @@ const statsCard = ({ repos, stars, followers, contributions, languages }) => {
       const lx = 20 + (index % 3) * 125;
       const ly = barY + 30 + Math.floor(index / 3) * 18;
       return (
-        `<circle cx="${lx + 5}" cy="${ly - 4}" r="5" fill="${languageColors[name] ?? fallbackColor}"/>` +
+        `<circle cx="${lx + 5}" cy="${ly - 4}" r="5" fill="${languageShades[index] ?? languageShades.at(-1)}"/>` +
         `<text x="${lx + 15}" y="${ly}" font-size="12" fill="${theme.text}">${escape(name.length > 12 ? `${name.slice(0, 11)}…` : name)} ${((bytes / total) * 100).toFixed(1)}%</text>`
       );
     })
@@ -243,6 +230,13 @@ const statsCard = ({ repos, stars, followers, contributions, languages }) => {
       legend,
   );
 };
+
+// Mixes a hex colour towards black; used for the darker side faces of a column.
+const shade = (hex, amount) => {
+  const from = hex.match(/\w\w/g).map((part) => Number.parseInt(part, 16))
+  const to = [0, 0, 0]
+  return `#${from.map((value, index) => Math.round(value + (to[index] - value) * amount).toString(16).padStart(2, '0')).join('')}`
+}
 
 // Isometric calendar of the last 53 weeks; a column grows with the contributions of its day.
 const isoCalendar = (github, gitlab) => {
@@ -262,7 +256,7 @@ const isoCalendar = (github, gitlab) => {
   const width = 480;
   const originX = (width - (weeks + 7) * a) / 2 + 7 * a;
   const originY = 70 + maxHeight;
-  const shades = ['#1a1d27', '#31478e', '#3179a6', '#5ad0e7', '#f2c36a'];
+  const shades = ['#e8e8ed', '#c7c7cc', '#8e8e93', '#48484a', '#2c2c2e'];
   const cells = days
     .map((day, index) => ({ ...day, week: Math.floor(index / 7), weekday: index % 7 }))
     .sort((left, right) => left.week + left.weekday - (right.week + right.weekday))
@@ -275,8 +269,8 @@ const isoCalendar = (github, gitlab) => {
       const left = `${x - a},${y - height + b} ${x},${y - height + 2 * b} ${x},${y + 2 * b} ${x - a},${y + b}`;
       const right = `${x + a},${y - height + b} ${x},${y - height + 2 * b} ${x},${y + 2 * b} ${x + a},${y + b}`;
       return (
-        `<polygon points="${left}" fill="${shades[level]}" fill-opacity="0.75"/>` +
-        `<polygon points="${right}" fill="${shades[level]}" fill-opacity="0.55"/>` +
+        `<polygon points="${left}" fill="${shade(shades[level], 0.2)}"/>` +
+        `<polygon points="${right}" fill="${shade(shades[level], 0.4)}"/>` +
         `<polygon points="${top}" fill="${shades[level]}"/>`
       );
     })
