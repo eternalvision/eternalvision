@@ -30,8 +30,8 @@ const languageColors = {
 };
 const fallbackColor = '#8b949e';
 const font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
-// Colours from the profile photo: navy shadows, the blue light, the cyan screen and the warm lamp.
-const theme = { background: '#0b1228', border: '#1d2a56', title: '#e3e8f2', text: '#8e98b2', accent: '#82a1f6' };
+// Colours from the profile photo, used evenly: the blue light, the cyan screen and the warm lamp on a neutral dark.
+const theme = { background: '#0d0f15', border: '#252933', title: '#e8eaf0', text: '#9097a8', accent: '#82a1f6' };
 
 const headers = {
   accept: 'application/vnd.github+json',
@@ -262,7 +262,7 @@ const isoCalendar = (github, gitlab) => {
   const width = 480;
   const originX = (width - (weeks + 7) * a) / 2 + 7 * a;
   const originY = 70 + maxHeight;
-  const shades = ['#16224a', '#1d2a56', '#2c4188', '#82a1f6', '#5ad0e7'];
+  const shades = ['#1a1d27', '#31478e', '#3179a6', '#5ad0e7', '#f2c36a'];
   const cells = days
     .map((day, index) => ({ ...day, week: Math.floor(index / 7), weekday: index % 7 }))
     .sort((left, right) => left.week + left.weekday - (right.week + right.weekday))
