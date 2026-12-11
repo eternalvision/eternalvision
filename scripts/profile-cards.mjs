@@ -14,11 +14,11 @@ const featured = [
 const outDir = process.argv[2] ?? 'dist';
 const token = process.env.GITHUB_TOKEN;
 
-// Monochrome languages: the largest share is the darkest grey.
-const languageShades = ['#1d1d1f', '#3a3a3c', '#636366', '#8e8e93', '#aeaeb2', '#c7c7cc'];
+// Monochrome languages: the largest share is the brightest grey.
+const languageShades = ['#ffffff', '#d1d1d6', '#aeaeb2', '#8e8e93', '#636366', '#48484a'];
 const font = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif";
-// Light monochrome in the style of Apple: #f5f5f7 surfaces, #1d1d1f ink, system greys.
-const theme = { background: '#f5f5f7', border: '#d2d2d7', title: '#1d1d1f', text: '#6e6e73', accent: '#1d1d1f' };
+// Pure black monochrome: #000000 surfaces, white ink, system greys.
+const theme = { background: '#000000', border: '#2c2c2e', title: '#ffffff', text: '#8e8e93', accent: '#ffffff' };
 
 const headers = {
   accept: 'application/vnd.github+json',
@@ -256,7 +256,7 @@ const isoCalendar = (github, gitlab) => {
   const width = 480;
   const originX = (width - (weeks + 7) * a) / 2 + 7 * a;
   const originY = 70 + maxHeight;
-  const shades = ['#e8e8ed', '#c7c7cc', '#8e8e93', '#48484a', '#2c2c2e'];
+  const shades = ['#2c2c2e', '#545456', '#8e8e93', '#d1d1d6', '#ffffff'];
   const cells = days
     .map((day, index) => ({ ...day, week: Math.floor(index / 7), weekday: index % 7 }))
     .sort((left, right) => left.week + left.weekday - (right.week + right.weekday))
