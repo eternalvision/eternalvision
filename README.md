@@ -320,14 +320,18 @@
 
 <h2 align="center">GitHub Activity</h2>
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/stats.svg" alt="GitHub stats" height="195" />
-  <img src="https://streak-stats.demolab.com?user=eternalvision&amp;theme=default&amp;background=000000&amp;border=2C2C2E&amp;border_radius=10&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=8E8E93&amp;dates=8E8E93&amp;stroke=2C2C2E" alt="GitHub streak" height="195" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/isocalendar.svg" alt="Contributions on GitHub and GitLab, last year" width="480" />
-</p>
+<table align="center">
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/stats.svg" alt="GitHub stats" width="340" />
+      <br />
+      <img src="https://streak-stats.demolab.com?user=eternalvision&amp;theme=default&amp;background=000000&amp;border=2C2C2E&amp;border_radius=10&amp;ring=FFFFFF&amp;fire=FFFFFF&amp;currStreakNum=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideNums=FFFFFF&amp;sideLabels=8E8E93&amp;dates=8E8E93&amp;stroke=2C2C2E" alt="GitHub streak" width="340" />
+    </td>
+    <td align="center" valign="middle">
+      <img src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/isocalendar.svg" alt="Contributions on GitHub and GitLab, last year" height="310" />
+    </td>
+  </tr>
+</table>
 
 <h2 align="center">Technology Stack</h2>
 
