@@ -1,6 +1,6 @@
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;height=190&amp;color=0:000000,50:0a0a0a,100:1c1c1e&amp;text=Alexander%20Priadchenko&amp;fontColor=ffffff&amp;fontSize=42&amp;fontAlignY=38&amp;desc=Full-Stack%20and%20DevOps%20Engineer%20%7C%20TypeScript%20%C2%B7%20React%20%C2%B7%20Svelte%20%C2%B7%20Node.js&amp;descAlignY=60&amp;descSize=16"
+    src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/header.svg"
     alt="Alexander Priadchenko - Full-Stack &amp; DevOps Engineer"
     width="100%" />
 </div>
@@ -677,7 +677,7 @@
 
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&amp;height=110&amp;section=footer&amp;color=0:1c1c1e,50:0a0a0a,100:000000"
+    src="https://raw.githubusercontent.com/eternalvision/eternalvision/output/footer.svg"
     alt="Footer wave"
     width="100%" />
 </div>

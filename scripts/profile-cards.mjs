@@ -136,12 +136,124 @@ const wrap = (text, width, lines) => {
   return result;
 };
 
-const frame = (width, height, body) =>
+// Snow falls in the cards and banners from December to February.
+const winter = [11, 0, 1].includes(new Date().getUTCMonth());
+
+// Seeded generator (mulberry32), so the snow of an image stays the same between daily rebuilds.
+const random = (seed) => () => {
+  seed = (seed + 0x6d2b79f5) | 0;
+  let value = Math.imul(seed ^ (seed >>> 15), 1 | seed);
+  value = (value + Math.imul(value ^ (value >>> 7), 61 | value)) ^ value;
+  return ((value ^ (value >>> 14)) >>> 0) / 4294967296;
+};
+
+// FNV-1a hash of a string, a seed for cards of the same size.
+const hash = (text) => [...text].reduce((value, char) => Math.imul(value ^ char.charCodeAt(0), 16777619), 2166136261);
+
+// CSS for the falling flakes; an image keeps its own keyframes for its height.
+const snowStyle = (height) =>
+  winter
+    ? `@keyframes snow-fall{from{transform:translateY(-8px)}to{transform:translateY(${height + 8}px)}}` +
+      '@keyframes snow-sway{from{transform:translateX(-3px)}to{transform:translateX(3px)}}' +
+      '.snow-fall{animation:snow-fall linear infinite}.snow-sway{animation:snow-sway ease-in-out infinite alternate}' +
+      '@media (prefers-reduced-motion:reduce){.snow{display:none}}'
+    : '';
+
+// A layer of white flakes over an image of the given size; empty outside winter.
+const snow = (width, height, seed) => {
+  if (!winter) {
+    return '';
+  }
+  const next = random(seed);
+  // At most 48 flakes, so a large image does not get heavy to animate.
+  const count = Math.min(48, Math.round((width * height) / 2200));
+  const flakes = Array.from({ length: count }, () => {
+    const x = (next() * width).toFixed(1);
+    const radius = (0.8 + next() * 1.4).toFixed(2);
+    const opacity = (0.35 + next() * 0.55).toFixed(2);
+    const fall = 7 + next() * 9;
+    const sway = 2.5 + next() * 2.5;
+    return (
+      `<g transform="translate(${x} 0)"><g class="snow-fall" style="animation-duration:${fall.toFixed(1)}s;animation-delay:-${(next() * fall).toFixed(1)}s">` +
+      `<circle class="snow-sway" r="${radius}" fill="#ffffff" fill-opacity="${opacity}" style="animation-duration:${sway.toFixed(1)}s"/></g></g>`
+    );
+  });
+  return `<g class="snow" aria-hidden="true">${flakes.join('')}</g>`;
+};
+
+const frame = (width, height, body, seed = width * height) =>
   `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}" role="img">` +
-  `<style>text{font-family:${font}}</style>` +
+  `<style>text{font-family:${font}}${snowStyle(height)}</style>` +
   `<rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10" fill="${theme.background}" stroke="${theme.border}"/>` +
   body +
+  (winter
+    ? `<clipPath id="card"><rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="10"/></clipPath>` +
+      `<g clip-path="url(#card)">${snow(width, height, seed)}</g>`
+    : '') +
   '</svg>';
+
+// Wide banners in place of capsule-render, so the header and the footer can carry the snow too.
+const bannerWidth = 854;
+// The back wave layers are wider than the banner, so they can drift sideways without showing an edge.
+const layerWidth = bannerWidth + 40;
+const bannerGradient = (id, stops) =>
+  `<linearGradient id="${id}" x1="0" x2="1" y1="0" y2="0">` +
+  stops.map((color, index) => `<stop offset="${index / (stops.length - 1)}" stop-color="${color}"/>`).join('') +
+  '</linearGradient>';
+const bannerStyle = (height) =>
+  `<style>text{font-family:${font}}` +
+  '@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-40px)}}' +
+  '.wave{animation:wave 6s ease-in-out infinite alternate}' +
+  '@media (prefers-reduced-motion:reduce){.wave{animation:none}}' +
+  `${snowStyle(height)}</style>`;
+// One period of a smooth wave from x = `from` to x = `to` around the height `base`: a crest of `lift`, then a trough.
+const waveEdge = (from, to, base, lift) => {
+  const step = Math.round((to - from) / 6);
+  const middle = Math.round((from + to) / 2);
+  return `C ${from + step} ${base + lift}, ${from + 2 * step} ${base + lift}, ${middle} ${base} S ${to - step} ${base - lift}, ${to} ${base}`;
+};
+const banner = (height, gradient, layers, title, body, seed) =>
+  `<svg xmlns="http://www.w3.org/2000/svg" width="${bannerWidth}" height="${height}" viewBox="0 0 ${bannerWidth} ${height}" role="img">` +
+  `<title>${escape(title)}</title>` +
+  bannerStyle(height) +
+  `<defs>${gradient}</defs>` +
+  layers +
+  body +
+  snow(bannerWidth, height, seed) +
+  '</svg>';
+
+// Header: a filled band whose lower edge waves, the name and the role on it.
+const headerBanner = (name, role) => {
+  const height = 190;
+  const shape = (width, base, lift) => `M0 0H${width}V${base} ${waveEdge(width, 0, base, lift)}Z`;
+  return banner(
+    height,
+    bannerGradient('band', ['#000000', '#0a0a0a', '#1c1c1e']),
+    `<path class="wave" d="${shape(layerWidth, 156, 24)}" fill="url(#band)" opacity="0.4"/>` +
+      `<path class="wave" style="animation-duration:9s" d="${shape(layerWidth, 146, -20)}" fill="url(#band)" opacity="0.4"/>` +
+      `<path d="${shape(bannerWidth, 136, 16)}" fill="url(#band)"/>`,
+    name,
+    `<text x="${bannerWidth / 2}" y="86" text-anchor="middle" font-size="42" font-weight="700" fill="#ffffff">${escape(name)}</text>` +
+      `<text x="${bannerWidth / 2}" y="120" text-anchor="middle" font-size="16" font-weight="600" fill="#ffffff">${escape(role)}</text>`,
+    7,
+  );
+};
+
+// Footer: the same band upside down, its upper edge waves.
+const footerBanner = () => {
+  const height = 110;
+  const shape = (width, base, lift) => `M0 ${height}V${base} ${waveEdge(0, width, base, lift)}V${height}Z`;
+  return banner(
+    height,
+    bannerGradient('band', ['#1c1c1e', '#0a0a0a', '#000000']),
+    `<path class="wave" d="${shape(layerWidth, 30, 18)}" fill="url(#band)" opacity="0.4"/>` +
+      `<path class="wave" style="animation-duration:9s" d="${shape(layerWidth, 42, -14)}" fill="url(#band)" opacity="0.4"/>` +
+      `<path d="${shape(bannerWidth, 54, 12)}" fill="url(#band)"/>`,
+    'Footer wave',
+    '',
+    11,
+  );
+};
 
 const repoIcon = (x, y) =>
   `<path transform="translate(${x} ${y})" fill="${theme.accent}" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8ZM5 12.25a.25.25 0 0 1 .25-.25h3.5a.25.25 0 0 1 .25.25v3.25a.25.25 0 0 1-.4.2l-1.45-1.087a.249.249 0 0 0-.3 0L5.4 15.7a.25.25 0 0 1-.4-.2Z"/>`;
@@ -179,6 +291,7 @@ const repoCard = (repo, description) => {
       `<text x="42" y="33" font-size="15" font-weight="600" fill="${theme.title}">${escape(repo.name)}</text>` +
       text +
       footer,
+    hash(repo.name),
   );
 };
 
@@ -289,6 +402,11 @@ const isoCalendar = (github, gitlab) => {
 
 const main = async () => {
   await mkdir(outDir, { recursive: true });
+  await writeFile(
+    join(outDir, 'header.svg'),
+    headerBanner('Alexander Priadchenko', 'Full-Stack and DevOps Engineer | TypeScript · React · Svelte · Node.js'),
+  );
+  await writeFile(join(outDir, 'footer.svg'), footerBanner());
   const profile = await rest(`/users/${user}`);
   const repos = (await restAll(`/users/${user}/repos?type=owner`)).filter((repo) => !repo.fork);
   for (const { repo, description } of featured) {
